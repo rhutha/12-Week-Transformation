@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12-week transformation plan</title>
+<meta name="claude:search" content="An interactive 12-week home fat-loss and muscle plan with tabs for overview, workouts, Indian vegetarian-plus-egg diet, desk-job movement, skin and lifestyle, and a tracker. Workouts open week by week and day by day with sets, reps, rest, tempo, form cues and an animated stick-figure demo of every exercise for kettlebells, dumbbells, band and slam ball, plus a searchable exercise library. Installable as a phone home-screen app.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1a7a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Transform">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0f1f);--ink:light-dark(#0e1430,#eef1ff);--mute:light-dark(#4b5373,#a6aed0);
+--line:light-dark(#e2e6f3,#222a47);--card:light-dark(#f3f5fd,#121933);--blue:light-dark(#1f3cff,#2440e0);
+--deep:light-dark(#0e1a7a,#0d1550);--acc:#ff5a1f;--acc2:light-dark(#fff0e9,#3a1a0d);--on:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,7vw,64px);font-weight:800}
+h2{font-size:clamp(30px,4.4vw,44px);font-weight:800;margin-bottom:14px}
+h3{font-size:24px;font-weight:700;margin:22px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(26px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+/* top */
+.top{background:var(--deep);color:var(--on);position:sticky;top:0;z-index:20}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px) 0}
+.brand{font:800 22px "Barlow Condensed",sans-serif;white-space:nowrap}
+.brand b{color:var(--acc)}
+.daypill{margin-left:auto;font-size:14px;opacity:.9;white-space:nowrap}
+nav.tabs{display:flex;gap:4px;overflow-x:auto;padding:8px max(5vw,16px) 0;max-width:1240px;margin:0 auto;scrollbar-width:none}
+nav.tabs a{flex:none;color:#c9d0ff;text-decoration:none;font:700 18px "Barlow Condensed",sans-serif;padding:10px 14px 12px;border-radius:10px 10px 0 0;min-height:44px}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+nav.tabs a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.view{display:none}.view.on{display:block}
+/* hero */
+.hero{background:var(--blue);color:var(--on)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(18px,3vw,40px);align-items:center}
+.hero p{color:#e3e8ff}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.fig{background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px}
+.fig .big{font-size:36px;font-weight:800}
+.fig span{display:block;font-size:14px;color:#dfe4ff}
+.chartbox{background:rgba(5,10,60,.35);border-radius:18px;padding:14px}
+.chartbox svg{width:100%;height:300px;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:6px}
+.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;vertical-align:middle;margin-right:6px}
+@media(max-width:820px){.hero .grid{grid-template-columns:minmax(0,1fr)}}
+/* general blocks */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border-radius:16px;padding:18px}
+.card h3{margin-top:0}
+.hot{background:var(--acc2);border-left:0;border-radius:16px;padding:18px}
+.hot strong{color:var(--acc)}
+ul{padding-left:20px;margin:0 0 12px}li{margin:4px 0}
+.k{font-weight:700}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;color:var(--mute);font-size:14px}
+tr.now td{background:var(--acc2)}
+.formula{font:500 15px/1.7 ui-monospace,Consolas,monospace;background:var(--card);border-radius:12px;padding:14px;overflow-x:auto;white-space:pre}
+.steps{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:15px}
+.bar .t{height:22px;background:var(--card);border-radius:6px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--blue);border-radius:6px}
+.bar .t i.a{background:var(--acc)}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ph{border-radius:14px;padding:14px;color:var(--on)}
+.ph .big{font-size:26px}
+.ph:nth-child(1){background:#2f4bff}.ph:nth-child(2){background:#1a2bb8}.ph:nth-child(3){background:var(--acc)}
+@media(max-width:620px){.phases{grid-template-columns:minmax(0,1fr)}}
+/* buttons */
+button,.btn{font:600 16px Inter,sans-serif;border:0;border-radius:12px;padding:10px 16px;min-height:44px;cursor:pointer;background:var(--card);color:var(--ink)}
+button.pri{background:var(--blue);color:var(--on)}
+button.sel{background:var(--ink);color:var(--bg)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+/* details */
+details{border-radius:14px;background:var(--card);margin:8px 0}
+details details{background:var(--bg);margin:8px 0}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;list-style:none;display:flex;gap:10px;align-items:center;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font:800 22px "Barlow Condensed",sans-serif;color:var(--acc);width:16px;flex:none}
+details[open]>summary::before{content:"–"}
+summary .tag{margin-left:auto;font-weight:500;font-size:14px;color:var(--mute);text-align:right}
+.dbody{padding:0 16px 16px}
+.wk-note{background:var(--acc2);border-radius:12px;padding:12px 14px;margin-bottom:10px;font-size:15px}
+.blk{margin:14px 0 6px;font:700 19px "Barlow Condensed",sans-serif;color:var(--blue)}
+.ex{border-top:1px solid var(--line);padding:10px 0}
+.ex .n{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chips span{background:var(--card);border-radius:8px;padding:2px 8px;font-size:14px;font-weight:600}
+details details .chips span{background:var(--card)}
+.ex .c{font-size:15px;color:var(--mute);margin:2px 0}
+.ex .h{font-size:15px}
+.ex .h b{color:var(--acc)}
+/* meals */
+.meal{display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.meal .tm{font-weight:700;color:var(--blue)}
+.meal .mk{text-align:right;white-space:nowrap;font-weight:600}
+.tot{display:flex;gap:16px;flex-wrap:wrap;font-weight:700;padding-top:10px;border-top:2px solid var(--ink)}
+/* timeline */
+.tl{display:grid;gap:0}
+.tl .r{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.tl .r .tm{font:800 22px "Barlow Condensed",sans-serif;color:var(--blue)}
+.tl .r.walk .tm{color:var(--acc)}
+/* tracker */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.chk{display:flex;gap:10px;align-items:center;background:var(--card);border-radius:12px;padding:12px;min-height:56px;cursor:pointer;font-weight:600}
+.chk input{width:24px;height:24px;accent-color:var(--blue);flex:none}
+.chk small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.grid84{display:grid;grid-template-columns:44px repeat(7,minmax(0,1fr));gap:4px;font-size:13px}
+.grid84 .wl{font-weight:700;color:var(--mute);align-self:center}
+.grid84 button{min-height:40px;padding:0;border-radius:8px;font-size:13px;font-weight:600;background:var(--card);color:var(--ink);position:relative}
+.grid84 button.f1{background:color-mix(in srgb,var(--blue) 30%,var(--card))}
+.grid84 button.f2{background:color-mix(in srgb,var(--blue) 60%,var(--card));color:#fff}
+.grid84 button.f3{background:var(--blue);color:#fff}
+.grid84 button.cur{outline:3px solid var(--acc);outline-offset:1px}
+.grid84 button.fut{opacity:.55}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+label.f{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--mute)}
+input,select,textarea{font:16px Inter,sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+textarea{min-height:80px}
+.chartcard svg{width:100%;height:260px;display:block}
+.mile{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mile .card .big{font-size:30px;color:var(--acc)}
+.done-badge{display:inline-block;background:var(--blue);color:#fff;border-radius:8px;padding:2px 8px;font-size:13px;font-weight:700}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.show{opacity:1}
+footer{background:var(--deep);color:#c9d0ff;font-size:14px}
+.top{padding-top:env(safe-area-inset-top,0px)}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+footer.band{padding-bottom:max(28px,env(safe-area-inset-bottom,0px))}
+.toast{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+.ex{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}
+svg.anim{width:100%;aspect-ratio:6/5;background:var(--card);border-radius:12px;color:var(--ink);display:block}
+.vid{display:inline-flex;align-items:center;min-height:40px;font-weight:600;font-size:14px;color:var(--blue);text-decoration:none}
+.vid:hover{text-decoration:underline}
+.lib{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px;margin-top:14px}
+.lib .card svg.anim{background:var(--bg);margin-bottom:10px}
+.lib .card h3{font-size:22px;margin:0 0 6px}
+.lib .card p{font-size:15px;margin-bottom:6px}
+.rlv{font-size:14px;margin:-2px 0 8px}
+@media(max-width:420px){.ex{grid-template-columns:100px minmax(0,1fr);gap:10px}.chips span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.meal{grid-template-columns:minmax(0,1fr) auto}.meal .tm{grid-column:1/-1}.bar{grid-template-columns:90px minmax(0,1fr) 56px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap"><div class="brand">86 <b>→</b> 75 · 12 weeks</div><div class="daypill" id="daypill"></div></div>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#workout">Workout</a><a href="#diet">Diet</a><a href="#desk">Desk routine</a><a href="#skin">Skin &amp; lifestyle</a><a href="#tracker">Tracker</a>
+  </nav>
+</header>
+
+<main>
+<!-- ================= OVERVIEW ================= -->
+<section class="view" id="v-overview">
+  <div class="band hero"><div class="wrap grid">
+    <div>
+      <h1>86 → 75 kg in 12 weeks</h1>
+      <p style="margin-top:12px">Lose about 0.9 kg a week, keep your muscle, and bring your cholesterol and liver numbers down. Hard from Week 1, built for a 35-year-old desk worker in Delhi with 8 kg weights.</p>
+      <div class="figs">
+        <div class="fig"><div class="big">1,850</div><span>kcal a day (weeks 1–4)</span></div>
+        <div class="fig"><div class="big">150 g</div><span>protein a day</span></div>
+        <div class="fig"><div class="big">10–15k</div><span>steps a day</span></div>
+        <div class="fig"><div class="big">3.5–4 L</div><span>water a day</span></div>
+      </div>
+    </div>
+    <div class="chartbox">
+      <svg id="heroChart" role="img" aria-label="Target weight line from 86 to 75 kg with your logged weights"></svg>
+      <div class="legend"><span><i style="background:#ffffff"></i>Target</span><span><i style="background:#ff5a1f"></i>Your weigh-ins</span></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>The honest verdict: aim for 75, not 72</h2>
+    <div class="cols">
+      <div class="card"><h3>75 kg is realistic</h3><p>That is 11 kg: about 1.5 kg of water and gut content in the first two weeks, then about 0.8 kg of fat a week. Hard, but doable if you hit your numbers on 9 days out of 10.</p></div>
+      <div class="card"><h3>72 kg is too fast</h3><p>14 kg needs about 1.2 kg a week for 12 weeks. At that pace a big part of the loss is muscle, your workouts suffer and hunger wins. If you are ahead of target at week 8, keep going after week 12 instead.</p></div>
+      <div class="card"><h3>What you will look like</h3><p>Your BMI is 29.8, so you are likely around 27–30% body fat (an estimate). At 75 kg with your muscle kept, you'll be about 16–20%: flat stomach, clear V-taper, abs showing in good light. Fully shredded actor-style abs (10–12%) for you is around 68–70 kg, about 8–12 more weeks after this plan.</p></div>
+      <div class="hot"><h3 style="margin-top:0">The pace that keeps muscle</h3><p><strong>0.7–1.0% of body weight a week</strong> (0.6–0.9 kg for you). Faster than 1% a week for more than 2 weeks = you're losing muscle. Your waist is the real scoreboard: for Indian men, under 90 cm is the healthy line for liver and heart.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Your numbers and how they're worked out</h2>
+    <div class="cols">
+      <div>
+        <div class="formula">BMR (Mifflin-St Jeor, male)
+= 10 × 86 kg + 6.25 × 170 cm − 5 × 35 + 5
+= 1,753 kcal
+
+TDEE = BMR × 1.55
+  (6 hard sessions + 10–15k steps)
+≈ 2,700 kcal
+
+Target = TDEE − 850 (≈31% deficit)
+≈ 1,850 kcal  →  ~0.8 kg fat a week</div>
+      </div>
+      <div>
+        <div class="formula">Protein = 2.0 g × 75 kg goal = 150 g
+  (600 kcal, never below 140 g)
+Fat     = 0.65 g × 75 kg ≈ 50 g
+  (450 kcal, mostly unsaturated)
+Carbs   = (1,850 − 600 − 450) ÷ 4
+        = 200 g (fibre 35 g+)
+Added sugar: under 15 g a day</div>
+      </div>
+    </div>
+    <h3>Calories by phase</h3>
+    <div class="steps" id="calBars"></div>
+    <p class="small mute" style="margin-top:10px">Why it drops: a lighter body burns about 25 kcal less per kg lost. Sunday is a refeed day (+400 kcal, mostly carbs) every week.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Week-by-week targets</h2>
+    <p>Weigh every morning after the toilet, before water. Use the <b>7-day average</b>, not one day. Waist targets fill in once you enter your starting waist in the Tracker.</p>
+    <div class="scroll"><table class="stack" id="targetTable"><thead><tr><th>Week</th><th>Target weight</th><th>Target waist</th><th>Calories</th><th>Steps a day</th><th>Phase</th></tr></thead><tbody></tbody></table></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>When progress stalls: the adjustment rules</h2>
+    <div class="cols">
+      <div class="card"><h3>Losing 0.6–1.0 kg a week</h3><p>Perfect. Change nothing, even if one week looks flat. Water hides fat loss for 7–10 days.</p></div>
+      <div class="card"><h3>Under 0.4 kg a week for 2 weeks, waist not moving</h3><ul><li>First, track every bite for 3 days. Oil, chai and "just one bite" are the usual leaks.</li><li>Then either cut 150 kcal (from carbs or fat, never protein) <b>or</b> add 2,000 steps a day. One change at a time.</li><li>Floor: never below 1,650 kcal or 140 g protein.</li></ul></div>
+      <div class="card"><h3>Over 1.3 kg a week after week 2, or strength falling</h3><p>Add 150 kcal of carbs (one roti or a banana), around your workout. Also do this if sleep breaks down or 2+ overtraining signs show up.</p></div>
+      <div class="card"><h3>Scale stuck, waist dropping</h3><p>You're losing fat and gaining muscle. Keep going. This is common for returning lifters in the first 4–6 weeks.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>See a doctor before Day 1 and at Week 12</h2>
+    <p>With high cholesterol and fatty liver, get a baseline so you can prove the plan worked. Show this plan to your doctor, and keep taking any medicine you're on (statins included) unless they say otherwise.</p>
+    <div class="cols">
+      <div class="card"><h3>Before you start</h3><ul>
+        <li><b>Lipid profile</b> (12-hour fast): LDL, HDL, triglycerides, total</li>
+        <li><b>LFT</b>: SGOT/AST, SGPT/ALT, GGT, bilirubin</li>
+        <li>HbA1c and fasting glucose (fatty liver often comes with insulin resistance)</li>
+        <li>Ultrasound abdomen for fatty liver grade (FibroScan if available)</li>
+        <li>TSH, vitamin D, B12, CBC, uric acid</li>
+        <li>Kidney function (creatinine) — you'll eat high protein and may take creatine</li>
+        <li>Blood pressure and resting heart rate</li></ul></div>
+      <div class="card"><h3>Week 6 (optional)</h3><p>Repeat LFT if your doctor wants to track the liver early. ALT often falls within weeks of losing weight and cutting sugar.</p><h3>Week 12</h3><p>Repeat the lipid profile, LFT, HbA1c and ultrasound/FibroScan. Losing 7–10% of body weight (you're aiming for 13%) is the level where fatty liver usually improves a lot.</p></div>
+      <div class="hot"><h3 style="margin-top:0">Stop and get checked if</h3><p>You feel chest pain or pressure, faint, get unusual breathlessness, palpitations, or sharp joint pain. <strong>Hard training is safe; pushing through these is not.</strong></p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Three phases, one direction</h2>
+    <div class="phases">
+      <div class="ph"><div class="big">Weeks 1–4</div><b>Hypertrophy + conditioning</b><p class="small" style="color:#e3e8ff;margin-top:6px">High volume, slow tempos, supersets. Re-wakes your muscles and builds work capacity.</p></div>
+      <div class="ph"><div class="big">Weeks 5–8</div><b>Strength-endurance + density</b><p class="small" style="color:#e3e8ff;margin-top:6px">More work in less time: EMOMs, density blocks, complexes. Heaviest fat burn. Deload in week 8.</p></div>
+      <div class="ph"><div class="big">Weeks 9–12</div><b>Peak + shred</b><p class="small" style="color:#fff3ec;margin-top:6px">Hardest variations, shortest rests, athletic finishers. Retest and photos in week 12.</p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= WORKOUT ================= -->
+<section class="view" id="v-workout">
+  <div class="band"><div class="wrap">
+    <h2>Your training week</h2>
+    <p>Six sessions of 60–75 minutes at 6:00 am, before work. An aesthetic split that hits shoulders, chest, back, arms and abs twice a week, with HIIT finishers to burn fat.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Day</th><th>Session</th><th>Finisher</th></tr></thead><tbody id="splitTable"></tbody></table></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>How to make 8 kg feel like 20 kg</h2>
+    <p>Muscle grows from tension and effort near failure, not the number on the weight. These are the tools used all through the plan.</p>
+    <div class="cols" id="methods"></div>
+    <p class="small mute" style="margin-top:12px">Tempo like <b>3-1-1-0</b> means 3 s lowering, 1 s pause at the bottom, 1 s lifting, no rest at the top. "AMRAP" = as many reps as possible with good form. "/side" = each side.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Every session follows this shape</h2>
+    <div class="cols">
+      <div class="card"><h3>Warm-up · 8 min</h3><ul>
+        <li>Walking pad 3 min, building to 6 km/h</li><li>World's greatest stretch ×5/side</li><li>Band dislocates ×15</li><li>Cat-cow ×10, glute bridge ×15</li><li>KB halo ×8 each way</li><li>KB swings ×15 easy, push-ups ×10</li></ul></div>
+      <div class="card"><h3>Cool-down · 5 min</h3><ul><li>Couch stretch 45 s/side</li><li>Child's pose with side reach 60 s</li><li>Doorway chest stretch 30 s/side</li><li>Box breathing 1 min (4 s in, 4 hold, 4 out, 4 hold)</li></ul></div>
+      <div class="card"><h3>Optional second session · 15–20 min</h3><p>Evening, 3 days a week max, only if sleep and energy are good:</p><ul><li>20 min brisk walk outside or on the pad (most days, best choice)</li><li>Arms pump: 3 rounds curl 15 + band pushdown 20 + hammer 12</li><li>Core: ab roller + hollow + side plank, 3 rounds</li><li>Stepper intervals: 10 × 30 s fast / 30 s easy</li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Daily steps: walk while you work</h2>
+    <div class="cols">
+      <div class="card"><h3>Where 12–15k steps come from</h3>
+        <div class="steps">
+          <div class="bar"><span>Morning</span><div class="t"><i style="width:15%"></i></div><b>1,500</b></div>
+          <div class="bar"><span>Pad block 1</span><div class="t"><i style="width:30%"></i></div><b>3,500</b></div>
+          <div class="bar"><span>After lunch</span><div class="t"><i style="width:12%"></i></div><b>1,500</b></div>
+          <div class="bar"><span>Pad block 2</span><div class="t"><i style="width:30%"></i></div><b>3,500</b></div>
+          <div class="bar"><span>Evening walk</span><div class="t"><i class="a" style="width:30%"></i></div><b>3,500</b></div>
+          <div class="bar"><span>Breaks, house</span><div class="t"><i style="width:15%"></i></div><b>1,500</b></div>
+        </div></div>
+      <div class="card"><h3>Walking pad rules</h3><ul>
+        <li>Work pace: 3–4 km/h for emails, calls and reading. Typing-heavy work: sit.</li>
+        <li>Two 40–45 min blocks: 10:00 and 3:00.</li>
+        <li>Phone calls = walking calls, always.</li>
+        <li>10-min walk after lunch and dinner lowers blood sugar spikes — very good for a fatty liver.</li>
+        <li>Delhi winter: when AQI is over 200, do your evening walk indoors on the pad.</li>
+        <li>Stepper: 10 min after lunch on weeks 5–12, or as finisher intervals.</li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>The 12 weeks, day by day</h2>
+    <p>Open a week, then a day. Each exercise shows sets × reps, rest, tempo, form cue and a harder version. Week 1 is your only re-adaptation week.</p>
+    <div class="seg" id="phaseSeg" role="group" aria-label="Choose phase"></div>
+    <div id="weeks"></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)" id="library"><div class="wrap">
+    <h2>Exercise library: see every move</h2>
+    <p>Each animation loops the movement from start to finish. Orange = the weight, band or ball; the faded arm and leg are on the far side. Tap "Watch a video" for a real coach demonstrating it.</p>
+    <label class="f" style="max-width:420px">Search exercises<input type="search" id="libSearch" placeholder="e.g. swing, push-up, curl" autocomplete="off"></label>
+    <div class="lib" id="lib"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Ab roller progression</h2>
+    <div class="steps" id="rollerBars"></div>
+    <p class="small mute" style="margin-top:10px">Move up only when you get all reps with a flat lower back. If your back arches or aches, drop a level.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Recovery keeps the plan going</h2>
+    <div class="cols">
+      <div class="card"><h3>10-min mobility (daily, evening)</h3><ul><li>90/90 hip switches ×10</li><li>Thoracic open books ×8/side</li><li>Deep squat hold 60 s (hold a door frame)</li><li>Couch stretch 45 s/side</li><li>Band shoulder dislocates ×15</li><li>Thread the needle ×8/side</li><li>Legs up the wall 2 min</li></ul></div>
+      <div class="card"><h3>Deload guidance</h3><p><b>Planned:</b> week 8. Keep the same exercises, weights and tempos, cut sets by 40%, skip finishers, keep steps.</p><p><b>Unplanned:</b> if 2+ warning signs last 3 days, take 2 easy days (walk + mobility), add 150 kcal of carbs and sleep 8 hours.</p></div>
+      <div class="hot"><h3 style="margin-top:0">Signs of overtraining</h3><ul><li>Morning resting heart rate up 7+ beats for 3 days</li><li>Strength or reps falling 2 sessions in a row</li><li>Soreness lasting over 72 hours</li><li>Poor sleep despite being tired; irritable, low mood</li><li>Joint pain (not muscle soreness)</li><li>No appetite, or crazy cravings</li></ul></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= DIET ================= -->
+<section class="view" id="v-diet">
+  <div class="band"><div class="wrap">
+    <h2>Eat like an athlete, heal your liver</h2>
+    <p>High protein, controlled carbs, very little sugar or fried food. Tasty Indian food you can keep eating after week 12. No tofu anywhere.</p>
+    <div class="steps" id="macroBars"></div>
+    <div class="cols" style="margin-top:18px">
+      <div class="card"><h3>Built for fatty liver</h3><ul><li>Sugar and sweet drinks out: fructose turns into liver fat fastest</li><li>Zero alcohol for 12 weeks</li><li>Fibre 35 g+: dal, sabzi, salad, isabgol</li><li>Black coffee 2 cups a day is linked to less liver fat</li><li>Losing 7–10% of body weight is the main cure</li></ul></div>
+      <div class="card"><h3>Built for cholesterol</h3><ul><li>Saturated fat under 15 g: very little ghee, butter, cream or full-fat paneer</li><li>Low-fat paneer and toned milk curd only</li><li>Oats, isabgol and dal lower LDL</li><li>Walnuts, flax and mustard oil for good fats</li><li>Cooking oil: 3–4 tsp a day total, measured</li></ul></div>
+      <div class="card"><h3>The plate rule</h3><p>Half the plate vegetables, a quarter protein (palm-sized paneer, soya, eggs, dal), a quarter carbs (1–2 roti or a fist of rice). Protein first, then veg, carbs last: you'll feel full sooner.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Meal timing for an early-workout home-office day</h2>
+    <div class="tl" id="mealTime"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>7-day rotating meal plan</h2>
+    <p>Repeat this week 12 times. Numbers are close estimates per meal. Weeks 5–8 drop about 50 kcal (one less tsp oil); weeks 9–12 drop about 100 (also half a roti less at dinner). Sunday is the refeed.</p>
+    <div class="seg" id="daySeg" role="group" aria-label="Choose day"></div>
+    <div class="card" id="dayMeals"></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Egg yolks or whites?</h2>
+    <div class="cols">
+      <div class="card"><h3>1 whole egg a day, the rest whites</h3><p>One yolk has about 185 mg of cholesterol. For most people, saturated fat (ghee, butter, cream, full-fat paneer) raises LDL more than egg yolks do. So: up to 7 whole eggs a week, plus as many whites as you like.</p></div>
+      <div class="card"><h3>Recheck at week 12</h3><p>If your LDL is still high after losing the weight, drop to 3–4 yolks a week. Whites: 3.6 g protein and 17 kcal each, zero fat. Buy them as whole eggs; packaged liquid whites are fine too.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Supplements: what's useful, what's dangerous for your liver</h2>
+    <div class="cols">
+      <div class="card"><h3>Worth taking</h3><ul>
+        <li><b>Whey isolate</b>, 1 scoop a day (2 on low-protein days). Safe for the liver at normal doses. Buy lab-tested from an authorised seller — fakes are common in India.</li>
+        <li><b>Creatine monohydrate</b>, 3–5 g daily. Keeps strength and muscle in a deficit. Tell your doctor: it slightly raises the blood creatinine reading.</li>
+        <li><b>Omega-3</b>, 1–2 g EPA+DHA. Lowers triglycerides. Algal oil if you want it vegetarian.</li>
+        <li><b>Isabgol</b> (psyllium), 1 tsp in water twice a day. Lowers LDL and keeps you full.</li>
+        <li><b>Vitamin D3</b>, only if your test is low, at the dose your doctor gives.</li></ul></div>
+      <div class="hot"><h3 style="margin-top:0">Avoid — liver risk</h3><ul>
+        <li>Fat burners and "thermogenic" pills</li>
+        <li>Garcinia, green tea extract capsules (green tea as a drink is fine)</li>
+        <li>"Liver detox" and herbal weight-loss mixes</li>
+        <li>Testosterone boosters, steroids, SARMs</li>
+        <li>Mass gainers (sugar plus calories)</li>
+        <li>High-dose niacin or ashwagandha without your doctor's OK</li></ul>
+        <p class="small"><strong>Ask your doctor before starting any supplement</strong>, especially if you're on medicine.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Craving swaps</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>When you want</th><th>Have this instead</th><th>Why it works</th></tr></thead><tbody id="swaps"></tbody></table></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Refeeds, free meals, eating out and weekends</h2>
+    <div class="cols">
+      <div class="card"><h3>Weekly refeed (Sunday)</h3><p>About 2,250 kcal: protein the same, fat stays low, the extra 400 comes from rice, roti, fruit and one small sweet. It refills your muscles, calms cravings and resets your head.</p></div>
+      <div class="card"><h3>Free meal every 2 weeks</h3><ul><li>Weeks 2, 4, 6, 8, 10: one meal, not a day</li><li>One plate, no buffet; eat the protein first</li><li>No alcohol, no "finish the box" dessert</li><li>Next meal is back on plan. No guilt, no skipping meals</li></ul></div>
+      <div class="card"><h3>Eating out rules</h3><ul><li>Tandoori or grilled: paneer tikka, soya chaap (not malai)</li><li>Dal tadka over dal makhani; tandoori roti over naan</li><li>Order a salad first, ask for less oil and no butter on top</li><li>Drinks: fresh lime soda without sugar, chaas, black coffee</li><li>Skip the bread basket and fried starters</li></ul></div>
+      <div class="card"><h3>Weekend rules</h3><ul><li>Wake within 1 hour of your weekday time</li><li>Steps still count: plan a long walk or a hike</li><li>One social meal, planned in advance</li><li>Saturday meal prep sets up your week</li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Weekly grocery list</h2>
+    <div class="cols" id="grocery"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Meal prep: 2 sessions a week</h2>
+    <div class="cols">
+      <div class="card"><h3>Saturday night · 10 min</h3><ul><li>Soak rajma and chana</li><li>Soak whole moong for sprouts</li><li>Hang 1.5 kg curd in a muslin cloth in the fridge (makes ~750 g hung curd)</li></ul></div>
+      <div class="card"><h3>Sunday · 90 min</h3><ul><li>Pressure-cook chana and rajma; keeps 4 days in the fridge</li><li>Boil soya chunks, squeeze, portion into 4 boxes of 60 g</li><li>Boil 10 eggs</li><li>Chop onion-tomato-capsicum mix for 3 days</li><li>Make green chutney and roast makhana + chana into jars</li><li>Cook a big pot of moong dal (3 days)</li></ul></div>
+      <div class="card"><h3>Wednesday · 45 min</h3><ul><li>Second hung curd batch</li><li>Fresh sprouts and a dal</li><li>Chop veg for Thursday–Saturday</li><li>Restock paneer and eggs</li></ul></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Water: 3.5–4 L a day</h2>
+    <p>Fill four 1-litre bottles each morning, each with a time limit. Add 500 ml for every hour of sweaty training. Pale yellow urine = right.</p>
+    <div class="steps" id="waterBars"></div>
+  </div></div>
+</section>
+
+<!-- ================= DESK ================= -->
+<section class="view" id="v-desk">
+  <div class="band"><div class="wrap">
+    <h2>Never sit more than 55 minutes</h2>
+    <p>Sitting all day undoes a morning workout: your metabolism, hips and posture all stall. Set an hourly reminder at :55. Each break is 2–5 minutes.</p>
+    <div class="tl" id="deskTL"></div>
+  </div></div>
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Fix your desk setup first</h2>
+    <div class="cols">
+      <div class="card"><h3>Screen and chair</h3><ul><li>Top of screen at eye level, an arm's length away. A laptop needs a stand plus a separate keyboard and mouse.</li><li>Elbows at 90°, shoulders relaxed, wrists straight</li><li>Feet flat, hips a little above knees</li><li>Rolled towel behind your lower back</li><li>Phone at eye level, never looking down for long</li></ul></div>
+      <div class="card"><h3>Posture problems and fixes</h3><ul><li><b>Forward head:</b> chin tucks ×10 every hour</li><li><b>Rounded shoulders:</b> band pull-aparts, doorway chest stretch</li><li><b>Tight hips:</b> couch stretch, 90/90 switches</li><li><b>Lower back ache:</b> glute bridges, dead bugs, walk more</li><li><b>Stiff upper back:</b> open books, cat-cow</li></ul></div>
+      <div class="card"><h3>Stretch menu</h3><ul><li><b>Neck:</b> ear to shoulder 20 s/side; chin to chest 20 s; levator stretch (nose to armpit) 20 s/side</li><li><b>Upper back:</b> thread the needle, seated twist, wall angels</li><li><b>Lower back:</b> child's pose, cat-cow, knee-to-chest</li><li><b>Hips:</b> couch stretch, pigeon pose, standing hip circles, hamstring fold</li></ul></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= SKIN & LIFESTYLE ================= -->
+<section class="view" id="v-skin">
+  <div class="band"><div class="wrap">
+    <h2>Clear skin: inside first</h2>
+    <p>Fried food, sugar, refined carbs and too little water all show on your face. This plan already fixes most of it; these habits finish the job.</p>
+    <div class="cols">
+      <div class="card"><h3>Eat more</h3><ul><li>Water 3.5–4 L, green tea</li><li>Amla and guava (vitamin C) — both in season in Delhi winter</li><li>Carrot, papaya, spinach (vitamin A)</li><li>Pumpkin seeds, chana, eggs (zinc)</li><li>Walnuts, flax (omega-3)</li><li>Curd (gut health)</li></ul></div>
+      <div class="card"><h3>Cut</h3><ul><li>Sugar, sweets, packaged juice</li><li>Fried snacks, maida, bakery</li><li>Lots of milk: if you break out, use curd instead of milk</li><li>If whey causes acne, switch to isolate or a plant protein</li></ul></div>
+      <div class="card"><h3>Habits</h3><ul><li>Wash your face right after training</li><li>Change pillowcase twice a week</li><li>Clean your phone screen daily; don't touch your face</li><li>Sleep 7–8 hours: skin repairs at night</li><li>Never pick or pop</li></ul></div>
+    </div>
+    <h3>Simple men's routine · about ₹1,500–2,000 total</h3>
+    <div class="cols">
+      <div class="card"><h3>Morning · 2 min</h3><ol><li>Gentle gel face wash (salicylic acid if oily)</li><li>Niacinamide 5–10% serum, 2–3 drops: oil control, marks</li><li>Oil-free gel moisturiser</li><li>Sunscreen SPF 50, PA++++ — Delhi sun darkens marks. Every day, even indoors near windows</li></ol></div>
+      <div class="card"><h3>Night · 2 min</h3><ol><li>Same face wash (twice if you wore sunscreen)</li><li>Salicylic acid 2% serum 3 nights a week (unclogs pores) or adapalene 0.1% gel, 2 nights a week to start</li><li>Moisturiser</li><li>Lip balm</li></ol></div>
+      <div class="hot"><h3 style="margin-top:0">Rules</h3><p>Give it 8 weeks. Start one product at a time. Don't scrub. Painful cysts or scars: <strong>see a dermatologist</strong> — they can prescribe what works fast.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Sleep 7.5 hours: 10:00 pm to 5:30 am</h2>
+    <p>Poor sleep raises hunger hormones and makes you lose muscle instead of fat. It's part of the training.</p>
+    <div class="tl" id="sleepTL"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Your day, start to finish</h2>
+    <div class="cols">
+      <div class="card"><h3>Morning routine</h3><div class="tl" id="amTL"></div></div>
+      <div class="card"><h3>Evening routine</h3><div class="tl" id="pmTL"></div></div>
+    </div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Confidence is built daily</h2>
+    <div class="cols" id="life"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Staying consistent for 84 days</h2>
+    <div class="cols">
+      <div class="card"><h3>Never miss twice</h3><p>One bad day is noise. Two is a new habit. After a miss, the next meal and the next workout are perfect.</p></div>
+      <div class="card"><h3>Minimum day</h3><p>Sick, travelling or swamped? 20 min: 100 swings + 50 push-ups + 50 squats, protein target, 8k steps. The streak lives.</p></div>
+      <div class="card"><h3>Design your house</h3><p>No namkeen, biscuits or sweets at home. Hung curd and boiled eggs at eye level in the fridge. Kettlebells by your desk.</p></div>
+      <div class="card"><h3>Lean on proof</h3><p>Same-light photos every Sunday. Tick the tracker daily. Tell one person your week-12 date. Motivation fades; systems and evidence don't.</p></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ================= TRACKER ================= -->
+<section class="view" id="v-tracker">
+  <div class="band"><div class="wrap">
+    <h2 id="todayTitle">Today</h2>
+    <p class="mute" id="todaySub"></p>
+    <div class="today" id="todayChecks"></div>
+    <div class="seg" style="margin-top:14px"><button id="prevDay">← Previous day</button><button id="nextDay">Next day →</button><button id="goToday" class="pri">Back to today</button></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>All 84 days</h2>
+    <p class="small mute">Darker = more boxes ticked. Tap any day to open it above.</p>
+    <div class="grid84" id="grid84"></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Weekly check-in</h2>
+    <p>Every Sunday morning: weigh, measure at the same spots (waist at the navel, chest at the nipples, arms flexed at the biggest point), and take front, side and back photos in the same light.</p>
+    <div class="form" style="margin-bottom:14px">
+      <label class="f">Start date (Day 1)<input type="date" id="startDate"></label>
+      <label class="f">Week<select id="ciWeek"></select></label>
+    </div>
+    <div class="form" id="ciForm">
+      <label class="f">Weight (kg)<input type="number" step="0.1" inputmode="decimal" id="ci_wt"></label>
+      <label class="f">Waist (cm)<input type="number" step="0.1" inputmode="decimal" id="ci_waist"></label>
+      <label class="f">Chest (cm)<input type="number" step="0.1" inputmode="decimal" id="ci_chest"></label>
+      <label class="f">Arms (cm)<input type="number" step="0.1" inputmode="decimal" id="ci_arms"></label>
+      <label class="f">Energy (1–10)<input type="number" min="1" max="10" id="ci_en"></label>
+      <label class="f">Skin (1–10)<input type="number" min="1" max="10" id="ci_sk"></label>
+      <label class="f">Photos taken<select id="ci_ph"><option value="">Not yet</option><option value="1">Yes</option></select></label>
+    </div>
+    <label class="f" style="margin-top:10px">Notes<textarea id="ci_note" placeholder="How did the week feel? Any pain, wins, strength records?"></textarea></label>
+    <div class="seg"><button class="pri" id="ciSave">Save check-in</button></div>
+    <p class="small mute">Week 0 is your starting day. Enter your start waist there and the waist targets appear everywhere.</p>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2 id="chartTitle">Progress against target</h2>
+    <div class="cols">
+      <div class="card chartcard"><h3>Weight (kg)</h3><svg id="wChart" role="img" aria-label="Weight chart"></svg><div class="legend"><span><i style="background:var(--mute)"></i>Target</span><span><i style="background:var(--acc)"></i>You</span></div></div>
+      <div class="card chartcard"><h3>Waist (cm)</h3><svg id="waChart" role="img" aria-label="Waist chart"></svg><div class="legend"><span><i style="background:var(--mute)"></i>Target</span><span><i style="background:var(--acc)"></i>You</span></div></div>
+    </div>
+    <div class="scroll" style="margin-top:16px"><table class="stack" id="ciTable"><thead><tr><th>Week</th><th>Weight</th><th>Waist</th><th>Chest</th><th>Arms</th><th>Energy</th><th>Skin</th><th>Habits</th></tr></thead><tbody></tbody></table></div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Milestones and rewards</h2>
+    <div class="mile" id="miles"></div>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Backup your data</h2>
+    <p id="saveNote" class="small mute">Everything saves in this browser automatically.</p>
+    <div class="seg"><button id="copyData">Copy backup</button><button id="showRestore">Restore from backup</button></div>
+    <div id="restoreBox" hidden><textarea id="restoreText" placeholder="Paste a backup here"></textarea><div class="seg"><button class="pri" id="doRestore">Restore</button></div></div>
+  </div></div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p>Food values are close estimates. This plan is general fitness guidance, not medical advice: check it with your doctor given your cholesterol and fatty liver.</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- core targets ---------- */
+const T=[86,84.6,83.7,82.8,82.0,81.1,80.2,79.3,78.5,77.6,76.7,75.8,75.0];
+const KCAL=w=>w===0?'—':w<=4?1850:w<=8?1800:1750;
+const STEPS=[0,10000,11000,12000,12000,13000,13000,13000,13000,14000,15000,15000,15000];
+const PH=w=>w<=4?0:w<=8?1:2;
+const PHN=['Hypertrophy','Density','Peak + shred'];
+
+/* ---------- state ---------- */
+const KEY='fit12.v1';
+const ld=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+let S;
+try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
+if(!S||typeof S!=='object')S={};
+S.start=S.start||ld();S.days=S.days||{};S.weeks=S.weeks||{};S.ts=S.ts||0;
+if(!S.weeks[0])S.weeks[0]={wt:86};
+let cloudRef=null,cloudReady=false,cloudTimer=null;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1600)};
+function save(stamp=true){
+  if(stamp)S.ts=Date.now();
+  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(cloudRef&&cloudReady){clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>{cloudRef.set(JSON.parse(JSON.stringify(S))).catch(()=>{})},1200)}
+}
+const dayNum=()=>{const n=Math.floor((pd(ld())-pd(S.start))/864e5)+1;return n};
+const clampDay=n=>Math.max(1,Math.min(84,n));
+let viewDay=clampDay(dayNum());
+const baseWaist=()=>{const v=parseFloat(S.weeks[0]?.waist);return isFinite(v)?v:null};
+const waistT=w=>{const b=baseWaist();return b==null?null:Math.round((b-0.9*(86-T[w]))*10)/10};
+
+/* ---------- overview ---------- */
+$('#calBars').innerHTML=[['Weeks 1–4',1850],['Weeks 5–8',1800],['Weeks 9–12',1750],['Sundays',2250]].map(([l,v],i)=>`<div class="bar"><span>${l}</span><div class="t"><i class="${i==3?'a':''}" style="width:${v/2700*100}%"></i></div><b>${v.toLocaleString('en-IN')}</b></div>`).join('')+`<div class="bar"><span>Maintenance</span><div class="t"><i style="width:100%;opacity:.35"></i></div><b>2,700</b></div>`;
+function renderTargets(){
+  const cw=Math.ceil(clampDay(dayNum())/7);
+  $('#targetTable tbody').innerHTML=T.map((t,w)=>{const wt=waistT(w);return `<tr class="${w===cw&&dayNum()>=1?'now':''}"><td>${w===0?'Start':'Week '+w}</td><td><b>${t.toFixed(1)} kg</b></td><td>${wt==null?'<span class="mute">add start waist</span>':wt.toFixed(1)+' cm'}</td><td>${KCAL(w)==='—'?'—':KCAL(w).toLocaleString('en-IN')}</td><td>${w?STEPS[w].toLocaleString('en-IN'):'—'}</td><td>${w?PHN[PH(w)]:'Tests + photos'}</td></tr>`}).join('');
+}
+
+/* ---------- charts ---------- */
+function chart(svg,target,actual,opt){
+  const W=svg.clientWidth||600,H=svg.clientHeight||280,p={l:44,r:14,t:14,b:30};
+  const vals=[...target,...actual].filter(v=>v!=null&&isFinite(v));
+  if(!vals.length){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle" fill="${opt.ink}" font-size="15">${esc(opt.empty||'No data yet')}</text>`;return}
+  let lo=Math.floor(Math.min(...vals)-1),hi=Math.ceil(Math.max(...vals)+1);
+  const x=i=>p.l+(W-p.l-p.r)*i/12,y=v=>p.t+(H-p.t-p.b)*(hi-v)/(hi-lo);
+  let g='';const step=Math.max(1,Math.ceil((hi-lo)/5));
+  for(let v=Math.ceil(lo);v<=hi;v+=step)g+=`<line x1="${p.l}" x2="${W-p.r}" y1="${y(v)}" y2="${y(v)}" stroke="${opt.grid}" stroke-width="1"/><text x="${p.l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="${opt.mute}">${v}</text>`;
+  for(let i=0;i<=12;i+=W<420?3:2)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="${opt.mute}">${i===0?'Start':'W'+i}</text>`;
+  const tp=target.map((v,i)=>v==null?null:`${x(i)},${y(v)}`).filter(Boolean).join(' ');
+  g+=`<polyline points="${tp}" fill="none" stroke="${opt.tc}" stroke-width="2.5" stroke-dasharray="6 5"/>`;
+  const pts=actual.map((v,i)=>v==null?null:[x(i),y(v),v]).filter(Boolean);
+  if(pts.length>1)g+=`<polyline points="${pts.map(q=>q[0]+','+q[1]).join(' ')}" fill="none" stroke="${opt.ac}" stroke-width="3.5" stroke-linejoin="round"/>`;
+  pts.forEach(q=>g+=`<circle cx="${q[0]}" cy="${q[1]}" r="5" fill="${opt.ac}"/>`);
+  if(pts.length){const q=pts[pts.length-1];g+=`<text x="${Math.min(q[0]+8,W-50)}" y="${q[1]-10}" font-size="13" font-weight="700" fill="${opt.ac}">${q[2]}</text>`}
+  const e=target[12];if(e!=null)g+=`<text x="${x(12)}" y="${y(e)+20}" text-anchor="end" font-size="13" font-weight="700" fill="${opt.tc}">${e}</text>`;
+  svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+}
+const series=k=>Array.from({length:13},(_,w)=>{const v=parseFloat(S.weeks[w]?.[k]);return isFinite(v)?v:null});
+function drawCharts(){
+  const cs=getComputedStyle(document.body);const mute=cs.getPropertyValue('--mute').trim()||'#888';
+  const hs=$('#heroChart');chart(hs,T,series('wt'),{tc:'#ffffff',ac:'#ff5a1f',grid:'rgba(255,255,255,.15)',mute:'#cfd6ff',ink:'#fff'});
+  const o={tc:$('#wChart').closest('.card')?getComputedStyle($('#wChart').closest('.card')).color:'#888',ac:'#ff5a1f',grid:'rgba(128,128,160,.2)',mute:'currentColor',ink:'currentColor'};
+  o.tc='rgba(128,135,170,.95)';
+  if($('#v-tracker').classList.contains('on')){
+    chart($('#wChart'),T,series('wt'),o);
+    const wt=T.map((_,w)=>waistT(w));
+    chart($('#waChart'),wt.every(v=>v==null)?[]:wt,series('waist'),{...o,empty:'Enter your start waist in Week 0'});
+  }
+}
+const ro=new ResizeObserver(()=>drawCharts());ro.observe($('#heroChart'));ro.observe($('#wChart'));
+
+/* ---------- workout data ---------- */
+const E={
+dpu:['Deficit push-up on DB handles','Hands on the dumbbells, body one hard plank, elbows at 45°, chest sinks below your hands, glutes squeezed.','Band across your back, pinned under your palms, or feet up on the sofa.'],
+bpu:['Band-resisted push-up','Band across your upper back, ends pinned under your palms. Explode up and lock out hard.','Double the band or pause 3 s just above the floor.'],
+arch:['Archer push-up','Wide hands. Shift your chest over one hand while the other arm stays straight.','One-arm push-up negatives, 5 s down.'],
+pike:['Feet-elevated pike push-up','Feet on the sofa, hips high over shoulders, lower your head in front of your hands to make a triangle.','Hands on DB handles for depth, then wall handstand push-up negatives.'],
+fp:['DB floor press','On the mat, elbows touch the floor softly, 2 s dead stop, press and squeeze your chest.','One arm at a time with 5 s lowering, hips bridged for a decline angle.'],
+fly:['Floor DB fly','Soft elbows, open wide until your upper arms touch the floor, then hug a big tree.','1½ reps, then band flies to failure.'],
+arn:['Arnold press','Start palms facing you, rotate out as you press. Ribs down, no arching.','Sit on the floor with legs straight (no back support), 4 s lowering.'],
+lat:['Lateral raise, 1½ reps','Lead with your elbows to shoulder height, half way down, back up, then all the way down. No swinging.','Lean-away single-arm raise holding a door frame; finish with band raises.'],
+kbp:['Single-arm KB strict press','KB racked on your forearm, glutes and abs squeezed, press straight up until your biceps touches your ear.','Bottoms-up press: hold the KB upside down.'],
+pp:['Double KB push press','Quarter dip with the knees, drive, press, then lower slowly for 3 s.','Double KB thruster (full squat into the press).'],
+dia:['Diamond push-up','Hands under your chest in a diamond, elbows brush your ribs.','Band-resisted or feet elevated.'],
+sk:['Floor skull crusher','One DB per hand, elbows point at the ceiling, lower beside your ears for 3 s.','At failure, turn it into close-grip presses for more reps (mechanical drop).'],
+ohe:['Band + DB overhead triceps extension','Stand on the band, hold it with the DB, elbows forward beside your ears, full stretch behind your head.','Single arm, 4 s lowering.'],
+dip:['Chair or sofa dip','Shoulders down and back, elbows travel straight back, 90° at the bottom.','Feet on a second chair, 8 kg DB on your lap.'],
+row:['Single-arm DB row + band','Hand and knee on the bed, flat back, pull your elbow to your hip, squeeze 3 s at the top. Stand on a band looped over your wrist for more load.','5 s lowering, or 1½ reps.'],
+bor:['Double DB bent-over row','Hinge to 45°, neutral spine, pull to your lower ribs, squeeze your shoulder blades.','Stand on a band and hold it with the DBs; 2 s pause on the ribs.'],
+gor:['KB gorilla row','Wide stance, two KBs between your feet. Row one while the other hand presses into its bell.','Hold the top for 2 s every rep.'],
+ren:['Renegade row','Plank on DB handles, feet wide, row without your hips twisting.','Add a push-up after each pair of rows.'],
+bpd:['Band overhead pull-down','Band overhead in both hands, pull it apart and down behind your head to your upper back. Drive elbows to your pockets.','Shorter grip, 2 s hold at the bottom.'],
+bpa:['Band pull-apart','Arms straight at chest height, pull until the band touches your chest, slow return.','Mix grips: overhand, underhand, diagonal.'],
+bfp:['Seated band face pull','Sit, band around your feet, pull towards your forehead with elbows high and thumbs back.','3 s hold at the end.'],
+pov:['DB pullover','Lie across the bed or on the floor, one DB in both hands, lower behind your head for a deep lat stretch, ribs down.','Across the bed edge for more stretch, 4 s down.'],
+ytw:['Prone Y-T-W raise','Face down, thumbs up, lift arms into a Y, a T, then a W, 1 s hold each.','Hold a 1-litre water bottle in each hand.'],
+hp:['KB high pull','Hinge, snap the hips, pull your elbow high and back, KB to chest height.','Progress to the snatch.'],
+cur:['DB curl, 4 s down','Elbows pinned to your sides, pinkies turn up at the top, full stretch at the bottom.','Stand on a band and curl band + DB together.'],
+c21:['21s curl','7 reps bottom half, 7 top half, 7 full — no rest.','Band + DB for all 21.'],
+ham:['Cross-body hammer curl','Thumb up, curl towards the opposite chest.','Hold one arm at 90° while the other works, then switch.'],
+spi:['Spider curl on bed edge','Chest on the bed edge, arms hang straight down, curl with no swing.','Drop to band curls at failure.'],
+bss:['Bulgarian split squat (2 × 8 kg)','Back foot on the sofa, torso slightly forward, front knee tracks over toes, 3 s down.','1½ reps, or front foot on a thick book for depth.'],
+fsq:['Double KB front squat (16 kg)','KBs racked on your forearms, elbows in, sit down between your hips, chest proud.','3 s pause at the bottom, or 1½ reps.'],
+rdl:['Single-leg RDL (2 × 8 kg)','Hips square, soft knee, reach your free heel back until your hamstring stretches.','5 s lowering, no toe touch between reps.'],
+lun:['Reverse lunge to knee drive','Step back, back knee kisses the floor, drive up into a high knee.','Hold both DBs, or make it a jump.'],
+jl:['Jump lunge','Drop into a lunge, explode and switch legs in the air, land soft.','Hold the slam ball at your chest.'],
+ht:['Single-leg hip thrust','Shoulders on the sofa, drive through the heel, 2 s squeeze at the top, ribs down.','8 kg DB on the hip plus a band over the hips.'],
+jsq:['Jump squat','Sit to parallel, jump as high as you can, land soft and quiet.','Hold one KB at your chest.'],
+cos:['Cossack squat','Wide stance, sit into one leg while the other stays straight, toes up.','Hold a KB at your chest.'],
+skt:['Skater squat','Stand on one leg, lower until your back knee touches a cushion.','Hold the DBs out in front as a counterweight, then without.'],
+cal:['Single-leg calf raise','Hold 8 kg, full stretch at the bottom, 2 s pause at the top.','Stand on a step edge for more range.'],
+sw:['KB swing','Hinge, don\'t squat. Hike the bell back, snap your hips, it floats to chest height. Plank hard at the top.','Double KB swing (16 kg) or hand-to-hand swings.'],
+sn:['KB snatch','Swing path, then pull and punch through so the bell rolls softly onto your forearm overhead.','Snatch test: max reps in 5 min.'],
+cl:['KB clean','Hike, drive the hips, keep the elbow close so the bell lands softly in the rack.','Double KB clean.'],
+th:['Double DB thruster','Full squat with DBs on your shoulders, drive up and press overhead in one move.','Double KB thruster, or a burpee between reps.'],
+tgu:['Turkish get-up','Eyes on the bell, arm locked, one slow step at a time up to standing and back down.','One slow rep per minute, 5 min a side.'],
+sl:['Slam ball slam','Reach up on your toes, slam with your whole body, squat to pick it up.','Rotational side slams, or add a burpee.'],
+bur:['Burpee','Chest to the floor, jump feet in, jump up and clap overhead.','Burpee plus tuck jump.'],
+far:['Farmer carry (8 kg KB each hand)','Walk tall around the room, shoulders packed down, slow breathing.','Suitcase carry with one KB: don\'t lean.'],
+rol:['Ab roller','Tuck your tailbone, roll only as far as your lower back stays flat, pull back with your abs, not your hips.','Use this week\'s level from the ab roller progression.'],
+hol:['Hollow body hold','Lower back pressed into the floor, arms and legs long and low.','Hollow rocks.'],
+db:['Weighted dead bug','One 8 kg DB above your chest, lower the opposite leg slowly, back glued to the floor.','Both DBs, slower.'],
+rt:['Slam ball Russian twist','Lean back 45°, feet up, rotate from the ribs, touch the ball beside each hip.','Use an 8 kg DB.'],
+vup:['V-up','Arms and legs meet above your hips, lower slowly.','Hold the slam ball.'],
+lr:['Leg raise to hip lift','Legs up, then lift your hips off the floor like pressing your feet into the ceiling.','Dragon flag negatives holding a heavy sofa leg.'],
+ptd:['Plank KB pull-through','Strong plank, drag the KB under your body side to side, hips don\'t move.','Feet closer together.'],
+wm:['KB windmill','KB locked overhead, push your hip out, slide the other hand down your leg, eyes on the bell.','3 s down, 3 s up.'],
+sp:['Side plank with reach-through','Straight line head to heels, thread the top arm under and back up.','Hold an 8 kg DB.'],
+mc:['Mountain climber','Shoulders over hands, drive the knees fast, hips low.','Cross-body knees.'],
+pad:['Walking pad or stepper intervals','Fast phase: brisk walk or easy jog at 7–9 km/h (or fast stepping) with arms pumping. Easy phase: 4–5 km/h.','Cut the easy phase to 40 s.'],
+dfn:['Dragon flag negative','Lie down, hold a heavy sofa leg behind your head, lift your body straight up, lower in 5 s as one plank.','Pause half way.']
+};
+// block: [title, [[id, sets, reps, rest, tempo]...]]
+const P=[
+/* PHASE 1 */
+[
+{t:'Chest, shoulders & triceps',f:'Lateral raise mechanical drop + ab roller',b:[
+ ['A · Superset',[['dpu',4,'12–15','—','3-1-1-0'],['fly',4,'15','90 s','3-2-1-0']]],
+ ['B · Shoulders',[['pike',4,'8–12','75 s','3-1-1-0']]],
+ ['C · Superset',[['arn',3,'12','—','3-0-1-0'],['lat',3,'12','60 s','2-0-1-1']]],
+ ['D · Chest',[['fp',3,'15','60 s','3-2-1-0']]],
+ ['E · Triceps superset',[['dia',3,'AMRAP','—','2-0-1-0'],['ohe',3,'20','60 s','2-1-1-0']]],
+ ['Finisher · 2 rounds',[['lat',2,'12 strict → band raises to failure → partials','60 s','—']]],
+ ['Core',[['rol',4,'8','45 s','3-1-2-0'],['hol',3,'30 s','30 s','—']]]]},
+{t:'Back, rear delts & biceps',f:'EMOM 10 min: 15 KB swings',b:[
+ ['A · Lats',[['row',4,'12/side','45 s','2-0-1-3']]],
+ ['B · Superset',[['bor',4,'15','—','3-1-1-1'],['bpd',4,'15','75 s','2-1-1-0']]],
+ ['C · Mid back',[['gor',3,'10/side','60 s','2-0-1-1']]],
+ ['D · Superset',[['pov',3,'15','—','4-1-1-0'],['ytw',3,'8 each','60 s','—']]],
+ ['E · Biceps giant set',[['cur',3,'10','—','4-0-1-0'],['ham',3,'12/side','—','2-0-1-0'],['spi',3,'AMRAP','90 s','2-0-1-1']]],
+ ['Finisher · EMOM 10 min',[['sw',10,'15 every minute','rest of the minute','—']]]]},
+{t:'Legs, glutes & conditioning',f:'Tabata: jump squats / slam ball + 10 min stepper',b:[
+ ['A · Squat',[['fsq',4,'15','75 s','3-1-1-0']]],
+ ['B · Single leg',[['bss',4,'10/leg','60 s','3-1-1-0']]],
+ ['C · Hinge',[['rdl',3,'10/leg','60 s','3-1-1-0']]],
+ ['D · Superset',[['ht',3,'15/leg','—','2-2-1-0'],['cos',3,'8/side','60 s','3-0-1-0']]],
+ ['E · Calves',[['cal',3,'15/leg','45 s','2-2-1-2']]],
+ ['Finisher · Tabata 4 min',[['jsq',4,'20 s on, 10 s off','—','—'],['sl',4,'20 s on, 10 s off','then 10 min stepper','—']]]]},
+{t:'Shoulders & arms (V-taper day)',f:'Core: dead bug + side plank',b:[
+ ['A · Press',[['kbp',4,'8/side','60 s','3-0-1-0']]],
+ ['B · Superset',[['lat',4,'15','—','2-0-1-1'],['bfp',4,'20','60 s','2-0-1-2']]],
+ ['C · Traps & rear delts',[['hp',4,'12/side','60 s','—']]],
+ ['D · Arms superset',[['sk',4,'12','—','3-0-1-0'],['spi',4,'12','60 s','2-0-1-1']]],
+ ['E · Arms superset',[['dip',3,'15','—','3-0-1-0'],['ham',3,'12/side','60 s','2-0-1-0']]],
+ ['Core',[['db',3,'10/side','30 s','3-0-1-0'],['sp',3,'10/side','30 s','—']]]]},
+{t:'Athletic full body + KB complex',f:'AMRAP 12 min metcon',b:[
+ ['A · KB complex · 5 rounds per side',[['cl',5,'5','—','—'],['kbp',5,'5','—','—'],['fsq',5,'5 (one KB, goblet)','—','—'],['sw',5,'5 one-arm','90 s after both sides','—']]],
+ ['B · Superset',[['ren',4,'8/side','—','—'],['lun',4,'10/leg','60 s','—']]],
+ ['C · Skill',[['tgu',3,'2/side','60 s','slow']]],
+ ['Finisher · AMRAP 12 min',[['th',1,'10','—','—'],['sl',1,'10','—','—'],['bur',1,'10','+ 1 min pad run at 9 km/h','—']]],
+ ['Core',[['rol',3,'10','45 s','3-1-2-0'],['rt',3,'20','30 s','—']]]]},
+{t:'Upper-body pump + abs',f:'Pad or stepper intervals 15 min',b:[
+ ['A · Giant set · 4 rounds, 2 min rest',[['bpu',4,'12','—','2-0-1-0'],['bor',4,'15','—','2-0-1-1'],['arn',4,'10','—','2-0-1-0'],['pov',4,'12','—','3-0-1-0'],['lat',4,'15','2 min','2-0-1-0']]],
+ ['B · Arms',[['c21',3,'21','60 s','—'],['dia',3,'AMRAP','60 s','—']]],
+ ['C · Core circuit · 3 rounds',[['vup',3,'15','—','—'],['lr',3,'12','—','2-0-1-0'],['hol',3,'30 s','—','—'],['ptd',3,'10/side','60 s','—']]],
+ ['Finisher · 15 min',[['pad',1,'1 min fast, 1 min easy ×7 (pad or stepper)','—','—']]]]},
+{t:'Rest + long walk',f:'60 min walk + mobility',rest:1}
+],
+/* PHASE 2 */
+[
+{t:'Push density',f:'EMOM 10: push press / slam',b:[
+ ['A · Density block 12 min',[['arch',1,'6/side','as many rounds as possible','—'],['pike',1,'6','—','—']]],
+ ['B · Compound set',[['fp',4,'10','—','5-1-1-0'],['fly',4,'10','75 s','3-1-1-0']]],
+ ['C · Stability',[['kbp',4,'6/side (bottoms-up)','60 s','3-1-1-0']]],
+ ['D · Mechanical drop · 3 rounds',[['lat',3,'12 strict + 12 lean-away + 20 band','60 s','—']]],
+ ['E · Triceps',[['dia',3,'AMRAP, band-resisted','—','—'],['ohe',3,'12','60 s','4-0-1-0']]],
+ ['Finisher · EMOM 10',[['pp',5,'12 (odd minutes)','—','—'],['sl',5,'15 (even minutes)','—','—']]],
+ ['Core',[['rol',4,'8','45 s','3-2-2-0'],['hol',3,'20 hollow rocks','30 s','—']]]]},
+{t:'Pull density',f:'Snatch EMOM 12 min',b:[
+ ['A · Lats',[['row',5,'10/side','45 s','3-0-1-3']]],
+ ['B · Density block 12 min',[['ren',1,'8/side','as many rounds as possible','—'],['bpd',1,'12','—','—']]],
+ ['C · Traps',[['hp',4,'12/side','60 s','—']]],
+ ['D · Superset',[['bfp',3,'20','—','2-0-1-2'],['ytw',3,'8 each','60 s','—']]],
+ ['E · Biceps',[['cur',4,'10 → band-only AMRAP','60 s','3-0-1-0'],['spi',3,'12 + 20 s hold at 90°','60 s','—']]],
+ ['Finisher · EMOM 12',[['sn',12,'10 every minute, switch hands each minute','rest of the minute','—']]]]},
+{t:'Legs strength-endurance',f:'Swing ladder + stepper',b:[
+ ['A · Single leg',[['bss',4,'8/leg 1½ reps','75 s','3-0-1-0']]],
+ ['B · Squat',[['fsq',5,'20','60 s','4-0-1-0']]],
+ ['C · Hinge',[['rdl',4,'12/leg','60 s','3-1-1-0']]],
+ ['D · Superset',[['ht',4,'15/leg (DB + band)','—','2-2-1-0'],['skt',3,'8/leg','60 s','3-0-1-0']]],
+ ['Finisher · Swing ladder',[['sw',1,'10-20-30-40-30-20-10 (double KB if you can)','walk 30 s between','—']]],
+ ['Then',[['pad',1,'10 min stepper, steady hard pace','—','—']]]]},
+{t:'Shoulders & arms density',f:'Core: windmill + dead bug',b:[
+ ['A · Ladder · 3 rounds',[['cl',3,'1-2-3-4-5 clean & press per side','90 s','—']]],
+ ['B · Giant set · 4 rounds',[['lat',4,'15','—','2-0-1-1'],['bpa',4,'20','—','—'],['arn',4,'10','—','3-0-1-0'],['ytw',4,'8 T-raises','90 s','—']]],
+ ['C · Arms · 4 rounds',[['sk',4,'10','—','3-0-1-0'],['cur',4,'10','—','3-0-1-0'],['dip',4,'10','—','—'],['ham',4,'10/side','60 s','—']]],
+ ['Core',[['wm',3,'6/side','45 s','3-0-3-0'],['db',3,'12/side','30 s','—']]]]},
+{t:'Athletic metcon',f:'EMOM 16 + carries',b:[
+ ['A · DB complex · 6 rounds',[['rdl',6,'6 (two-leg RDL)','—','—'],['bor',6,'6','—','—'],['cl',6,'6 hang clean (DBs)','—','—'],['fsq',6,'6 front squat (DBs)','—','—'],['pp',6,'6 push press (DBs)','90 s','—']]],
+ ['B · EMOM 16 (4 rounds)',[['sw',4,'15','—','—'],['bur',4,'10','—','—'],['sl',4,'12','—','—'],['mc',4,'30 s','—','—']]],
+ ['C · Carries',[['far',3,'60 s','45 s','—']]],
+ ['Core',[['rol',3,'10','45 s','3-2-2-0'],['rt',3,'24','30 s','—']]]]},
+{t:'Upper pump + Tabata',f:'2 Tabatas',b:[
+ ['A · Superset × 5',[['bpu',5,'15','—','—'],['bor',5,'15','60 s','2-0-1-1']]],
+ ['B · Superset × 4',[['pike',4,'10','—','3-0-1-0'],['bpd',4,'15','60 s','—']]],
+ ['C · Superset × 3',[['lat',3,'12 (1½ reps)','—','—'],['bfp',3,'20','45 s','—']]],
+ ['Finisher · 2 Tabatas',[['mc',8,'20 s on / 10 s off','1 min','—'],['th',8,'20 s on / 10 s off','—','—']]],
+ ['Core',[['vup',3,'15','—','—'],['lr',3,'12','—','—'],['sp',3,'10/side','45 s','—']]]]},
+{t:'Rest + long walk',f:'60 min walk + mobility',rest:1}
+],
+/* PHASE 3 */
+[
+{t:'Push peak',f:'AMRAP 10: push-up / push press / slam',b:[
+ ['A · Heaviest push-up',[['bpu',5,'8 (deficit, doubled band)','75 s','3-2-1-0']]],
+ ['B · Vertical push',[['pike',5,'5 wall handstand negatives or deficit band pike','75 s','5-0-1-0']]],
+ ['C · Chest',[['fp',4,'10/side (one arm)','45 s','4-1-1-0']]],
+ ['D · Drop set × 4',[['lat',4,'15 strict + 15 partials + 20 band','60 s','—']]],
+ ['E · Burnout',[['arch',3,'AMRAP/side','—','—'],['dia',3,'AMRAP','60 s','—']]],
+ ['Finisher · AMRAP 10',[['dpu',1,'5','—','—'],['pp',1,'10','—','—'],['sl',1,'15','—','—']]],
+ ['Core',[['rol',5,'5','60 s','standing or slow kneeling'],['hol',3,'45 s','30 s','—']]]]},
+{t:'Pull peak',f:'5-minute snatch test',b:[
+ ['A · Lats',[['row',5,'8/side','45 s','4-0-1-3']]],
+ ['B · Superset × 4',[['gor',4,'10/side','—','2-0-1-2'],['ren',4,'8/side','75 s','—']]],
+ ['C · Lat stretch',[['pov',4,'12','45 s','4-1-1-0']]],
+ ['D · 100-rep challenge',[['bpa',1,'100 face pulls + pull-aparts, fewest sets','—','—']]],
+ ['E · Biceps',[['c21',4,'21 (band + DB)','60 s','—'],['ham',3,'12/side + 20 s hold','45 s','—']]],
+ ['Finisher · Snatch test',[['sn',1,'Max reps in 5 min, switch hands freely. Log it!','—','—']]]]},
+{t:'Legs athletic',f:'"The 300" for time',b:[
+ ['A · Single leg',[['bss',4,'10/leg, 3 s pause','60 s','3-3-1-0']]],
+ ['B · Power',[['jl',4,'10/leg','60 s','explosive']]],
+ ['C · Squat',[['fsq',4,'20 (1½ reps on last 5)','60 s','3-0-1-0']]],
+ ['D · Hinge',[['rdl',4,'10/leg + knee drive','60 s','3-0-X-0']]],
+ ['E · Glutes',[['ht',3,'20/leg','45 s','1-2-1-0']]],
+ ['Finisher · The 300 (cap 20 min)',[['sw',1,'100','—','—'],['jsq',1,'100 air squats','—','—'],['sl',1,'50','—','—'],['bur',1,'50','—','—']]]]},
+{t:'V-taper peak',f:'Core: dragon flag + windmill',b:[
+ ['A · Mechanical drop × 4/side',[['kbp',4,'5 strict → 5 push press','60 s','3-0-1-0']]],
+ ['B · Shoulder giant set × 4',[['lat',4,'20','—','—'],['arn',4,'10','—','4-0-1-0'],['bfp',4,'20','—','—'],['bpa',4,'20','90 s','—']]],
+ ['C · Arms giant set × 5',[['sk',5,'12 → close press','—','3-0-1-0'],['spi',5,'12','—','—'],['dip',5,'15','—','—'],['c21',5,'21','60 s','—']]],
+ ['Core',[['dfn',4,'4','60 s','5-0-1-0'],['wm',3,'6/side','45 s','—']]]]},
+{t:'Athletic finisher day',f:'Chipper for time',b:[
+ ['A · KB flow · 6 rounds per side',[['cl',6,'1 clean → squat → press → windmill → snatch → 5 swings','60 s after both sides','—']]],
+ ['B · Chipper (cap 25 min)',[['sw',1,'50','—','—'],['sl',1,'40','—','—'],['th',1,'30','—','—'],['bur',1,'20','—','—'],['tgu',1,'10 (5/side)','—','—']]],
+ ['Core',[['rol',4,'5 standing partials or 10 kneeling slow','60 s','—']]]]},
+{t:'Upper shred + 3 Tabatas',f:'3 Tabatas',b:[
+ ['A · Giant set × 5',[['bpu',5,'15','—','—'],['bor',5,'15','—','—'],['pike',5,'10','—','—'],['bpd',5,'15','—','—'],['lat',5,'15','90 s','—']]],
+ ['B · Tabatas (1 min between)',[['bur',8,'20 s / 10 s','—','—'],['sw',8,'20 s / 10 s','—','—'],['mc',8,'20 s / 10 s','—','—']]],
+ ['Core',[['vup',3,'20','—','—'],['lr',3,'15','—','—'],['ptd',3,'12/side','45 s','—']]]]},
+{t:'Rest + long walk',f:'60 min walk + mobility',rest:1}
+]];
+/* ---------- exercise animations ---------- */
+// pose: [hipX,hipY,torsoDeg, hand1X,hand1Y, hand2X,hand2Y, foot1X,foot1Y, foot2X,foot2Y, elbowBend?, kneeBend?]
+// angle: 0 = down, 90 = forward (right), 180 = up, -90 = back
+const ST=[60,56,180, 60,80,60,80, 59,92,61,92];
+const PUT=[52,74,116, 76,92,76,92, 20,92,20,92],PUB=[55,84,99, 76,92,76,92, 20,92,20,92];
+const LIE=(h1,h2,eb)=>[45,86,90, ...h1, ...(h2||h1), 30,92,30,92, eb??1, 1];
+const AN={
+push:{k:[PUT,PUB]},
+dpu:{k:[PUT,PUB],pr:{h:'db'}},
+bpu:{k:[PUT,PUB],pr:{band:'back'}},
+pike:{k:[[46,52,40, 64,92,64,92, 20,74,20,74],[50,56,25, 64,92,64,92, 20,74,20,74]],bench:[4,74,28,18]},
+fp:{k:[LIE([68,60]),LIE([68,75],null,-1)],pr:{h:'db'}},
+fly:{k:[LIE([68,60]),LIE([76,82])],pr:{h:'db'}},
+press:{k:[[60,56,180, 64,32,64,32, 58,92,62,92],[60,56,180, 61,6,61,6, 58,92,62,92]],pr:{h:'db'}},
+kbp:{k:[[60,56,180, 64,32,60,80, 58,92,62,92],[60,56,180, 61,6,60,80, 58,92,62,92]],pr:{h1:'kb'}},
+pp:{k:[[60,56,180, 64,32,64,32, 58,92,62,92],[61,61,178, 65,37,65,37, 58,92,62,92],[60,54,180, 61,4,61,4, 58,92,62,92]],pr:{h:'kb'}},
+lat:{v:'f',k:[[60,56,180, 51,60,69,60, 55,92,65,92],[60,56,180, 28,36,92,36, 55,92,65,92]],pr:{h:'db'}},
+bpa:{v:'f',k:[[60,56,180, 57,42,63,42, 55,92,65,92],[60,56,180, 30,40,90,40, 55,92,65,92]],pr:{band:'hh'}},
+bpd:{v:'f',k:[[60,56,180, 50,6,70,6, 55,92,65,92],[60,56,180, 38,34,82,34, 55,92,65,92,[-1,1]]],pr:{band:'hh'}},
+row:{k:[[58,58,95, 80,84,84,72, 46,92,62,92],[58,58,95, 68,60,84,72, 46,92,62,92]],pr:{h1:'db',band:'hf'},bench:[82,72,36,20]},
+bor:{k:[[54,60,130, 72,72,72,72, 54,92,56,92],[54,60,130, 62,50,62,50, 54,92,56,92]],pr:{h:'db'}},
+gor:{k:[[52,66,105, 64,62,74,86, 52,92,56,92],[52,66,105, 74,86,64,62, 52,92,56,92]],pr:{h:'kb'}},
+ren:{k:[PUT,[52,74,116, 64,76,76,92, 20,92,20,92]],pr:{h:'db'}},
+bfp:{k:[[44,86,176, 70,62,70,62, 80,90,80,90],[44,86,176, 54,52,54,52, 80,90,80,90,-1]],pr:{band:'fh'}},
+pov:{k:[LIE([68,60]),LIE([98,84])],pr:{h1:'db'}},
+ytw:{k:[[45,88,90, 96,91,96,91, 10,90,10,90],[45,86,93, 94,78,94,78, 10,88,10,88]]},
+hp:{k:[[52,58,128, 48,84,48,84, 56,92,58,92],[60,56,180, 72,30,72,30, 58,92,62,92,-1]],pr:{h1:'kb'}},
+curl:{k:[[60,56,180, 61,60,61,60, 58,92,62,92],[60,56,180, 67,36,67,36, 58,92,62,92]],pr:{h:'db'}},
+spi:{k:[[58,60,140, 73,70,73,70, 56,92,60,92],[58,60,140, 81,46,81,46, 56,92,60,92]],pr:{h:'db'}},
+sk:{k:[LIE([68,60]),LIE([82,76],null,-1)],pr:{h:'db'}},
+ohe:{k:[[60,56,180, 61,6,61,6, 58,92,62,92],[60,56,180, 53,26,53,26, 58,92,62,92]],pr:{h1:'db',band:'hf'}},
+dip:{k:[[50,66,172, 41,70,41,70, 74,92,74,92],[52,80,172, 41,70,41,70, 74,92,74,92]],bench:[16,70,24,22]},
+bss:{k:[[62,58,180, 62,90,62,90, 72,92,26,72],[58,68,178, 59,94,59,94, 72,92,26,72]],pr:{h:'db'},bench:[4,72,26,20]},
+fsq:{k:[[60,56,180, 65,32,65,32, 58,92,62,92],[48,74,160, 62,50,62,50, 58,92,60,92]],pr:{h:'kb'}},
+th:{k:[[48,74,160, 62,50,62,50, 58,92,60,92],[60,55,180, 61,4,61,4, 58,92,62,92]],pr:{h:'db'}},
+jsq:{k:[[48,74,158, 68,58,68,58, 58,92,60,92],[60,46,180, 58,80,58,80, 60,82,62,82]]},
+rdl:{k:[[60,56,180, 60,80,60,80, 60,92,58,92],[58,58,95, 82,86,82,86, 60,92,22,52]],pr:{h:'db'}},
+lun:{k:[ST,[56,70,180, 56,94,56,94, 68,92,34,92],[60,56,180, 62,80,62,80, 60,92,72,68]]},
+jl:{k:[[56,70,180, 50,90,64,90, 68,92,34,92],[60,58,180, 56,90,62,90, 62,86,56,86],[56,70,180, 64,90,50,90, 34,92,68,92]]},
+ht:{k:[[48,86,-112, 36,90,36,90, 74,92,74,92],[52,72,-92, 40,74,40,74, 74,92,88,62]],bench:[4,74,24,18]},
+cos:{v:'f',k:[[44,72,185, 46,48,48,48, 34,92,92,92],[76,72,175, 72,48,74,48, 28,92,86,92]],pr:{h1:'kb'}},
+skt:{k:[[60,56,180, 82,40,82,40, 60,92,50,78],[54,72,170, 86,52,86,52, 62,92,38,86]]},
+cal:{k:[[60,56,180, 60,80,60,80, 60,92,62,92],[60,51,180, 60,80,60,80, 60,92,62,92]],pr:{h1:'db'}},
+sw:{k:[[52,58,128, 46,84,46,84, 56,92,58,92],[60,56,180, 88,34,88,34, 58,92,62,92]],pr:{h:'kb'}},
+sn:{k:[[52,58,128, 46,84,58,72, 56,92,58,92],[60,56,180, 76,28,60,80, 58,92,62,92,-1],[60,56,180, 62,4,60,80, 58,92,62,92]],pr:{h1:'kb'}},
+cl:{k:[[52,58,128, 46,84,58,72, 56,92,58,92],[60,56,180, 66,32,60,80, 58,92,62,92]],pr:{h1:'kb'}},
+tgu:{k:[[44,88,90, 67,61,56,92, 30,92,8,90,1,1],[46,86,150, 58,38,36,92, 30,92,8,90,1,1],[60,56,180, 61,6,60,80, 58,92,62,92]],pr:{h1:'kb'}},
+sl:{k:[[60,53,180, 62,6,62,6, 60,92,60,92],[52,72,135, 80,86,80,86, 56,92,58,92]],pr:{h1:'ball'}},
+bur:{k:[[60,50,180, 62,4,62,4, 60,92,61,92],[54,76,130, 74,92,74,92, 58,92,60,92],[55,82,100, 76,92,76,92, 20,92,20,92]]},
+far:{k:[[60,57,180, 60,84,60,84, 68,92,52,92],[60,57,180, 60,84,60,84, 52,92,68,92]],pr:{h:'kb'}},
+walk:{k:[[60,57,180, 68,74,52,74, 68,92,52,92],[60,57,180, 52,74,68,74, 52,92,68,92]]},
+rol:{k:[[44,76,145, 62,88,62,88, 22,92,22,92],[52,82,100, 100,88,100,88, 22,92,22,92]],pr:{h1:'roller'}},
+hol:{k:[[56,88,100, 106,72,106,72, 18,82,18,82],[56,88,105, 106,68,106,68, 18,78,18,78]]},
+db:{k:[[45,88,90, 68,62,68,62, 28,70,28,70,1,1],[45,88,90, 68,62,96,80, 28,70,8,84,1,1]],pr:{h1:'db'}},
+rt:{v:'f',k:[[60,88,165, 42,84,48,84, 46,82,74,82],[60,88,195, 72,84,78,84, 46,82,74,82]],pr:{h1:'ball'}},
+vup:{k:[[56,88,90, 102,88,102,88, 18,88,18,88],[56,88,140, 36,52,36,52, 28,56,28,56]]},
+lr:{k:[[56,88,90, 58,92,58,92, 20,88,20,88],[56,86,90, 58,92,58,92, 52,50,52,50]]},
+ptd:{k:[PUT,[52,74,116, 54,88,76,92, 20,92,20,92]],pr:{h1:'kb'}},
+wm:{v:'f',k:[[60,56,180, 51,60,74,6, 52,92,70,92],[62,58,235, 40,86,98,-10, 52,92,70,92]],pr:{h2:'kb'}},
+sp:{k:[[48,76,112, 70,40,70,92, 16,90,16,90],[48,76,112, 54,88,70,92, 16,90,16,90]]},
+mc:{k:[[52,74,116, 76,92,76,92, 20,92,58,84],[52,74,116, 76,92,76,92, 58,84,20,92]]},
+dfn:{k:[[66,66,20, 96,90,96,90, 52,30,52,30],[48,84,82, 96,90,96,90, 12,80,12,80]]}
+};
+const AMAP={dia:'push',arch:'push',arn:'press',c21:'curl',ham:'curl',cur:'curl',pad:'walk'};
+const animKey=id=>AN[id]?id:(AMAP[id]||'walk');
+const dirv=a=>{a*=Math.PI/180;return [Math.sin(a),Math.cos(a)]};
+function ik(r,t,a,b,s){let dx=t[0]-r[0],dy=t[1]-r[1],d=Math.hypot(dx,dy)||.001;const ux=dx/d,uy=dy/d;d=Math.min(Math.max(d,Math.abs(a-b)+.01),a+b-.01);const x=(a*a-b*b+d*d)/(2*d),h=Math.sqrt(Math.max(0,a*a-x*x));return [[r[0]+ux*x-uy*h*s,r[1]+uy*x+ux*h*s],[r[0]+ux*d,r[1]+uy*d]]}
+const pair=(v,f,def)=>v==null?def:Array.isArray(v)?v:f?[v,-v]:[v,v];
+function frame(def,u){
+  const k=def.k,f=def.v==='f',path=[];for(let i=0;i<k.length;i++)path.push(i);for(let i=k.length-2;i>0;i--)path.push(i);
+  const seg=path.length,pos=u*seg,si=Math.floor(pos)%seg;let w=pos-Math.floor(pos);
+  w=Math.min(1,Math.max(0,(w-.12)/.76));w=w*w*(3-2*w);
+  const A=k[path[si]],B=k[path[(si+1)%seg]],src=w<.5?A:B;
+  const p=A.slice(0,11).map((v,i)=>v+(B[i]-v)*w);
+  const E=pair(src[11],f,f?[1,-1]:[1,1]),K=pair(src[12],f,f?[1,-1]:[-1,-1]);
+  const hip=[p[0],p[1]],d=dirv(p[2]),sh=[hip[0]+d[0]*23,hip[1]+d[1]*23],hd=[hip[0]+d[0]*32,hip[1]+d[1]*32];
+  let S1=sh,S2=sh,H1=hip,H2=hip;
+  if(f){const q=[-d[1],d[0]];S1=[sh[0]-q[0]*9,sh[1]-q[1]*9];S2=[sh[0]+q[0]*9,sh[1]+q[1]*9];H1=[hip[0]-q[0]*5,hip[1]-q[1]*5];H2=[hip[0]+q[0]*5,hip[1]+q[1]*5]}
+  return {f,hip,sh,hd,S1,S2,H1,H2,a1:ik(S1,[p[3],p[4]],14,13,E[0]),a2:ik(S2,[p[5],p[6]],14,13,E[1]),l1:ik(H1,[p[7],p[8]],18,18,K[0]),l2:ik(H2,[p[9],p[10]],18,18,K[1])};
+}
+const pt=a=>a[0].toFixed(1)+','+a[1].toFixed(1);
+const limb=(r,l,o)=>`<polyline points="${pt(r)} ${pt(l[0])} ${pt(l[1])}" fill="none" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"${o?' opacity=".38"':''}/>`;
+function prop(kind,at){
+  const [x,y]=at;
+  if(kind==='db')return `<rect x="${(x-5).toFixed(1)}" y="${(y-1.6).toFixed(1)}" width="10" height="3.2" rx="1" fill="var(--acc)"/><rect x="${(x-6).toFixed(1)}" y="${(y-3).toFixed(1)}" width="2.6" height="6" rx="1" fill="var(--acc)"/><rect x="${(x+3.4).toFixed(1)}" y="${(y-3).toFixed(1)}" width="2.6" height="6" rx="1" fill="var(--acc)"/>`;
+  if(kind==='kb')return `<circle cx="${x.toFixed(1)}" cy="${(y+5).toFixed(1)}" r="4.4" fill="var(--acc)"/><circle cx="${x.toFixed(1)}" cy="${(y+1).toFixed(1)}" r="2.4" fill="none" stroke="var(--acc)" stroke-width="1.6"/>`;
+  if(kind==='ball')return `<circle cx="${x.toFixed(1)}" cy="${(y+1).toFixed(1)}" r="5.5" fill="var(--acc)"/>`;
+  if(kind==='roller')return `<circle cx="${x.toFixed(1)}" cy="${(y).toFixed(1)}" r="4" fill="none" stroke="var(--acc)" stroke-width="2.4"/>`;
+  return '';
+}
+function drawAnim(svg,ts){
+  const def=AN[svg.dataset.a];if(!def)return;
+  const per=(def.d||1300)*(def.k.length===2?2:2*(def.k.length-1));
+  let u=(ts%per)/per;
+  if(RM){const seg=def.k.length===2?2:2*(def.k.length-1);u=(Math.floor(u*seg)+.99)/seg}
+  const F=frame(def,u);let g=`<line x1="2" x2="118" y1="93.5" y2="93.5" stroke="var(--line)" stroke-width="2"/>`;
+  if(def.bench){const [x,y,w,h]=def.bench;g+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="var(--line)"/>`}
+  const pr=def.pr||{};
+  if(pr.band==='hh')g+=`<line x1="${pt(F.a1[1]).replace(',','" y1="')}" x2="${pt(F.a2[1]).replace(',','" y2="')}" stroke="var(--acc)" stroke-width="1.8"/>`;
+  if(pr.band==='hf')g+=`<line x1="${pt(F.a1[1]).replace(',','" y1="')}" x2="${pt(F.l1[1]).replace(',','" y2="')}" stroke="var(--acc)" stroke-width="1.4" stroke-dasharray="3 2"/>`;
+  if(pr.band==='fh')g+=`<line x1="${pt(F.a1[1]).replace(',','" y1="')}" x2="${pt(F.l1[1]).replace(',','" y2="')}" stroke="var(--acc)" stroke-width="1.8"/>`;
+  if(F.f){
+    g+=limb(F.H1,F.l1)+limb(F.H2,F.l2)+`<line x1="${pt(F.H1).replace(',','" y1="')}" x2="${pt(F.H2).replace(',','" y2="')}" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/><line x1="${pt(F.hip).replace(',','" y1="')}" x2="${pt(F.sh).replace(',','" y2="')}" stroke="currentColor" stroke-width="4.6" stroke-linecap="round"/><line x1="${pt(F.S1).replace(',','" y1="')}" x2="${pt(F.S2).replace(',','" y2="')}" stroke="currentColor" stroke-width="4.2" stroke-linecap="round"/>`+limb(F.S1,F.a1)+limb(F.S2,F.a2);
+  }else{
+    const foot=(l,o)=>`<line x1="${pt(l[1]).replace(',','" y1="')}" x2="${(l[1][0]+4).toFixed(1)}" y2="${l[1][1].toFixed(1)}" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"${o?' opacity=".38"':''}/>`;
+    g+=limb(F.S2,F.a2,1)+limb(F.H2,F.l2,1)+foot(F.l2,1)+`<line x1="${pt(F.hip).replace(',','" y1="')}" x2="${pt(F.sh).replace(',','" y2="')}" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>`+limb(F.H1,F.l1)+foot(F.l1)+limb(F.S1,F.a1);
+  }
+  g+=`<circle cx="${F.hd[0].toFixed(1)}" cy="${F.hd[1].toFixed(1)}" r="6" fill="currentColor"/>`;
+  if(pr.band==='back')g+=`<path d="M${pt(F.a1[1])} Q${pt(F.sh)} ${pt(F.a2[1])}" fill="none" stroke="var(--acc)" stroke-width="1.6"/>`;
+  const h1=pr.h1||pr.h,h2=pr.h2||pr.h;
+  if(h2&&!F.f&&pr.h)g+=`<g opacity=".55">${prop(h2,F.a2[1])}</g>`;else if(h2&&(F.f||pr.h2))g+=prop(h2,F.a2[1]);
+  if(h1)g+=prop(h1,F.a1[1]);
+  svg.innerHTML=g;
+}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const VIS=new Set();
+const aio=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?VIS.add(e.target):VIS.delete(e.target)),{rootMargin:'80px'});
+const animSVG=(id,name)=>`<svg class="anim" data-a="${animKey(id)}" viewBox="0 0 120 100" role="img" aria-label="Animated demo: ${esc(name)}"></svg>`;
+function hookAnims(root){root.querySelectorAll('svg.anim:not([data-h])').forEach(s=>{s.dataset.h=1;drawAnim(s,0);aio.observe(s)})}
+let lastT=0;
+function tick(ts){if(ts-lastT>(RM?400:33)){lastT=ts;VIS.forEach(s=>{if(s.isConnected)drawAnim(s,ts);else VIS.delete(s)})}requestAnimationFrame(tick)}
+requestAnimationFrame(tick);
+const vidURL=n=>'https://www.youtube.com/results?search_query='+encodeURIComponent(n.replace(/\(.*?\)/g,'').replace(/,.*$/,'').trim()+' exercise proper form');
+
+const DN=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+const W=[null,
+ ['Re-adaptation','Do one set less than listed on every exercise. Stop 2–3 reps short of failure. Learn every tempo. Expect soreness by Wednesday — walk it off.'],
+ ['Full volume','All sets. Last set of each exercise to 1 rep short of failure.'],
+ ['Slow it down','Add 2 reps per set, or make every lowering 4 s. Cut rest by 10 s.'],
+ ['Phase 1 peak','Add 1 set to exercises A and B. Finishers +2 min. Sunday: Week 4 check-in and milestone.'],
+ ['New phase, new methods','Write down your density-block rounds and EMOM totals. These are your numbers to beat.'],
+ ['Beat last week','Density blocks: 1 more round. EMOMs: 1 more rep each minute.'],
+ ['Hardest week of Phase 2','Add 1 round to complexes. Cut rest by 15 s. Sleep 8 hours this week.'],
+ ['Deload','Same exercises, weights and tempos; cut every set count by 40%; skip finishers. Steps stay. Sunday: Week 8 check-in.'],
+ ['Peak phase begins','Hardest variations. Rest exactly as written — use a timer.'],
+ ['Push the edge','Add reps on every first exercise. Cut rest 15 s across the board.'],
+ ['Hardest week of the plan','Every finisher, full effort. Rest cut another 15 s. Eat every gram of protein.'],
+ ['Peak and retest','Mon–Thu as written. Friday: retest snatch (5 min), max push-ups, ab roller. Saturday: light 30 min. Sunday: final weigh-in, tape, photos.']];
+const ROLLER=['Kneeling, roll out to a wall (partials)','Kneeling, full range','Kneeling, 2 s pause fully out','Kneeling, 5 s roll out','Standing, roll out to a wall','Standing, longer range'];
+const rollerLvl=w=>Math.min(5,Math.floor((w-1)/2));
+
+$('#splitTable').innerHTML=P[0].map((d,i)=>`<tr><td><b>${DN[i]}</b></td><td>${esc(d.t)}</td><td>${esc(d.f)}</td></tr>`).join('');
+$('#methods').innerHTML=[
+ ['Slow eccentrics','3–5 s lowering. Muscle does most damage-and-grow work on the way down.'],
+ ['Pauses','2–3 s at the hardest point removes bounce, so the muscle does all the work.'],
+ ['Unilateral work','One arm or leg holds both 8 kg weights: 16 kg per limb.'],
+ ['1½ reps','Half rep plus full rep = double the time under tension.'],
+ ['Band stacking','Stand on the band and hold it with the DB: heaviest at the top, where 8 kg feels easy.'],
+ ['Mechanical drop sets','Hardest version to failure, then an easier one, then partials. No weight change needed.'],
+ ['Supersets & giant sets','Back-to-back exercises, less rest: more work, higher heart rate.'],
+ ['Density, EMOM, AMRAP, Tabata','More work in the same time. Beat your number each week.'],
+ ['Complexes & KB flows','Several lifts without putting the weight down: strength plus cardio.'],
+ ['Calisthenics progressions','Push-up → band → archer → one-arm negatives; pike → wall handstand negatives.']
+].map(([h,t])=>`<div class="card"><h3>${h}</h3><p>${t}</p></div>`).join('');
+$('#rollerBars').innerHTML=ROLLER.map((r,i)=>`<div class="bar"><span>Weeks ${i*2+1}–${i*2+2}</span><div class="t"><i class="${i>3?'a':''}" style="width:${(i+1)/6*100}%"></i></div><b>L${i+1}</b></div><p class="rlv">${r}</p>`).join('');
+
+let curPhase=PH(Math.ceil(clampDay(dayNum())/7));
+function renderPhaseSeg(){
+  $('#phaseSeg').innerHTML=['Weeks 1–4 · Hypertrophy','Weeks 5–8 · Density','Weeks 9–12 · Peak'].map((l,i)=>`<button data-ph="${i}" class="${i===curPhase?'sel':''}" aria-pressed="${i===curPhase}">${l}</button>`).join('');
+  const cw=Math.ceil(clampDay(dayNum())/7);
+  let h='';for(let w=curPhase*4+1;w<=curPhase*4+4;w++){
+    h+=`<details data-w="${w}" ${w===cw?'open':''}><summary>Week ${w} · ${esc(W[w][0])}<span class="tag">${STEPS[w].toLocaleString('en-IN')} steps · ${KCAL(w)} kcal</span></summary><div class="dbody"><div class="wk-note"><b>This week:</b> ${esc(W[w][1])} <br><b>Ab roller:</b> L${rollerLvl(w)+1} — ${esc(ROLLER[rollerLvl(w)])}.</div>${P[curPhase].map((d,i)=>`<details data-w="${w}" data-d="${i}"><summary>${DN[i]} · ${esc(d.t)}<span class="tag">${esc(d.f)}</span></summary><div class="dbody day"></div></details>`).join('')}</div></details>`;
+  }
+  $('#weeks').innerHTML=h;
+}
+function dayHTML(w,i){
+  const d=P[PH(w)][i];
+  if(d.rest)return `<p><b>Active recovery.</b> 60-min brisk walk outside (or on the pad if AQI is over 200) + the 10-min mobility routine. Optional: 20 min easy stepper. This is where your body actually rebuilds.</p><p class="small mute">Sunday morning: weigh-in, tape measurements and photos in the Tracker. Prep food for the week.</p>`;
+  const dl=w===1,dd=w===8;
+  return `<p class="small mute">Warm-up 8 min first, cool-down 5 min after.${dl?' <b>Week 1: one set less on everything.</b>':''}${dd?' <b>Deload: cut sets by 40%, skip the finisher.</b>':''}</p>`+d.b.map(([title,list])=>`<div class="blk">${esc(title)}</div>`+list.map(([id,s,r,rest,tempo])=>{const e=E[id];let ss=s;if(dl&&s>1)ss=s-1;if(dd&&s>1)ss=Math.max(1,Math.round(s*0.6));const sets=s>1?`${ss} × ${r}`:r;return `<div class="ex">${animSVG(id,e[0])}<div><div class="n">${esc(e[0])}</div><div class="chips"><span>${esc(sets)}</span>${rest&&rest!=='—'?`<span>Rest ${esc(rest)}</span>`:''}${tempo&&tempo!=='—'?`<span>Tempo ${esc(tempo)}</span>`:''}</div><div class="c">${esc(e[1])}</div><div class="h"><b>Harder:</b> ${esc(e[2])}</div><a class="vid" href="${vidURL(e[0])}" target="_blank" rel="noopener">Watch a video ↗</a></div></div>`}).join('')).join('');
+}
+$('#phaseSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curPhase=+b.dataset.ph;renderPhaseSeg()});
+$('#weeks').addEventListener('toggle',e=>{const el=e.target;if(el.open&&el.dataset.d!=null){const box=el.querySelector('.day');if(box&&!box.innerHTML){box.innerHTML=dayHTML(+el.dataset.w,+el.dataset.d);hookAnims(box)}}},true);
+
+/* ---------- library ---------- */
+const LIBIDS=Object.keys(E);
+$('#lib').innerHTML=LIBIDS.map(id=>{const e=E[id];return `<div class="card" data-s="${esc((e[0]+' '+id).toLowerCase())}">${animSVG(id,e[0])}<h3>${esc(e[0])}</h3><p>${esc(e[1])}</p><p class="mute"><b>Harder:</b> ${esc(e[2])}</p><a class="vid" href="${vidURL(e[0])}" target="_blank" rel="noopener">Watch a video ↗</a></div>`}).join('');
+hookAnims($('#lib'));
+$('#libSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();$('#lib').querySelectorAll('.card').forEach(c=>{c.hidden=q&&!c.dataset.s.includes(q)})});
+
+/* ---------- diet ---------- */
+$('#macroBars').innerHTML=[['Protein','150 g · 600 kcal',600,''],['Carbs','200 g · 800 kcal',800,''],['Fat','50 g · 450 kcal',450,'a']].map(([l,t,v,c])=>`<div class="bar"><span><b>${l}</b></span><div class="t"><i class="${c}" style="width:${v/800*100}%"></i></div><b style="white-space:nowrap">${t.split(' · ')[0]}</b></div>`).join('')+'<p class="small mute" style="margin-top:6px">Total 1,850 kcal. Protein 32%, carbs 43%, fat 25%.</p>';
+const tl=(sel,rows,walkIdx=[])=>{$(sel).innerHTML=rows.map(([t,h],i)=>`<div class="r${walkIdx.includes(i)?' walk':''}"><div class="tm">${t}</div><div>${h}</div></div>`).join('')};
+tl('#mealTime',[
+ ['5:30','Wake. 500 ml water, sunlight on the balcony for 5 min.'],
+ ['5:40','<b>Pre-workout:</b> black coffee + a small banana or apple. Light fuel, no heavy stomach.'],
+ ['6:00','<b>Train</b> 60–75 min. Sip 500 ml water.'],
+ ['7:45','<b>Breakfast = biggest protein meal</b> (45–55 g): eggs or chilla + whey + some carbs. Your muscles soak it up now.'],
+ ['11:00','Chaas or a fruit if hungry. Otherwise just water.'],
+ ['1:00','<b>Lunch</b> (35–40 g protein): dal + paneer/soya + roti/rice + big salad. Then a 10-min walk.'],
+ ['4:30','<b>Chai time</b>: chai without sugar + a protein snack. This is the danger hour — eat before you get hungry.'],
+ ['7:30','<b>Dinner</b> (35–40 g protein): lighter on carbs, heavy on veg. Finish 2.5 h before bed.'],
+ ['9:15','Only if hungry: hung curd or warm haldi milk (skimmed). Then brush your teeth — kitchen closed.']],[3]);
+const M=[
+ ['Mon',[['5:40','Pre-workout','Black coffee + 1 small banana',95,1],['7:45','Breakfast','Egg bhurji: 1 whole egg + 6 whites, onion, tomato, capsicum, 1 tsp oil · 1 multigrain roti · whey in water',460,56],['11:00','Mid-morning','250 ml chaas with roasted jeera',40,2],['1:00','Lunch','Low-fat paneer bhurji 100 g (1 tsp oil) · 1 katori moong dal · 1 roti · big salad',505,33],['4:30','Chai time','Chai, no sugar · roasted chana 30 g',155,8],['7:30','Dinner','Soya chunk curry (60 g dry, 1 tsp oil) · lauki sabzi · 1 jowar roti · cucumber salad',470,38],['9:15','If hungry','Hung curd 150 g with cinnamon',110,11]]],
+ ['Tue',[['5:40','Pre-workout','Black coffee + 1 apple',85,0],['7:45','Breakfast','2 moong dal chillas (60 g dal, 1 tsp oil) stuffed with 50 g low-fat paneer · mint chutney · whey in water',470,50],['11:00','Mid-morning','1 guava',70,1],['1:00','Lunch','Rajma-soya curry (30 g rajma + 30 g soya, 1 tsp oil) · 100 g cooked brown rice · cucumber raita 150 g · salad',510,33],['4:30','Chai time','Chai, no sugar · 1 boiled egg + 2 boiled whites with chaat masala',150,15],['7:30','Dinner','Palak paneer (125 g low-fat paneer, 1 tsp oil) · 1 roti · salad',435,31],['9:15','If hungry','Hung curd 200 g',150,15]]],
+ ['Wed',[['5:40','Pre-workout','Black coffee + 1 small banana',95,1],['7:45','Breakfast','Protein oats: 40 g oats + whey + 150 g hung curd + ½ apple · 3 boiled egg whites',465,52],['1:00','Lunch','Chole (1 katori, 1 tsp oil) · paneer tikka 150 g low-fat, pan-grilled · onion-tomato salad',525,41],['4:30','Chai time','Chai, no sugar · roasted makhana 25 g',155,5],['7:30','Dinner','Egg curry: 2 whole eggs + 4 whites in onion-tomato gravy (1 tsp oil) · mixed veg · 1 jowar roti',480,33],['9:15','If hungry','Hung curd 200 g',150,15]]],
+ ['Thu',[['5:40','Pre-workout','Black coffee + 1 small banana',95,1],['7:45','Breakfast','2 besan chillas made with 40 g besan + 6 egg whites, veg, 1 tsp oil · green chutney · whey in water',430,56],['11:00','Mid-morning','250 ml chaas',40,2],['1:00','Lunch','Soya veg pulao (40 g soya + 40 g raw rice, 1 tsp oil) · raita 150 g · salad',475,32],['4:30','Chai time','Chai, no sugar · sprouts chaat 1 cup with onion, tomato, lemon',155,10],['7:30','Dinner','Paneer-capsicum stir-fry (125 g low-fat paneer, 1 tsp oil) · 1 multigrain roti · clear veg soup',445,31],['9:15','If hungry','Hung curd 200 g',150,15]]],
+ ['Fri',[['5:40','Pre-workout','Black coffee + 1 small banana',95,1],['7:45','Breakfast','Masala omelette: 1 whole egg + 5 whites, spinach, onion, 1 tsp oil · 1 slice multigrain toast · whey in water',400,52],['11:00','Mid-morning','Papaya 200 g',80,1],['1:00','Lunch','Masoor dal 1 katori · matar paneer (100 g low-fat paneer, 1 tsp oil) · 1 bajra roti · salad',540,36],['4:30','Chai time','Chai, no sugar · roasted chana 30 g',155,8],['7:30','Dinner','Soya keema (50 g soya granules, 1 tsp oil) in lettuce cups or with 1 roti · salad',380,31],['9:15','If hungry','Hung curd 200 g',150,15]]],
+ ['Sat',[['5:40','Pre-workout','Black coffee + 1 small banana',95,1],['7:45','Breakfast','1 multigrain paratha stuffed with 75 g low-fat paneer (½ tsp ghee) · hung curd 150 g · whey in water',515,55],['1:00','Lunch','Millet khichdi (40 g foxtail millet + 30 g moong dal, 1 tsp ghee) · paneer tikka 120 g · salad',550,36],['4:30','Chai time','Chai, no sugar · 1 boiled egg + 2 whites',150,15],['7:30','Dinner','Chana-soya salad bowl: 100 g boiled chana + 30 g soya + veg, lemon, 1 tsp olive oil · clear soup',395,28],['9:15','If hungry','Skimmed haldi milk 250 ml',90,9]]],
+ ['Sun · refeed',[['8:00','Breakfast','Veg poha (40 g) with 10 g peanuts · 1 whole egg + 4 whites bhurji · 1 banana · whey in water',610,52],['1:00','Refeed lunch','Chole · 2 roti + 150 g rice · raita · salad · 1 small bowl skimmed-milk kheer or 1 piece kaju katli',830,26],['4:30','Chai time','Chai, no sugar · fruit chaat',165,4],['7:30','Dinner','Paneer tikka 150 g · grilled veg · 2 roti · mint chutney',555,38],['9:15','If hungry','Hung curd 200 g',150,15]]]
+];
+let curDay=(new Date().getDay()+6)%7;
+function renderMeals(){
+  $('#daySeg').innerHTML=M.map((d,i)=>`<button data-d="${i}" class="${i===curDay?'sel':''}" aria-pressed="${i===curDay}">${d[0]}</button>`).join('');
+  const d=M[curDay];const k=d[1].reduce((a,m)=>a+m[3],0),p=d[1].reduce((a,m)=>a+m[4],0);
+  $('#dayMeals').innerHTML=`<h3 style="margin-top:0">${d[0]}</h3>`+d[1].map(m=>`<div class="meal"><div class="tm">${m[0]}</div><div><b>${m[1]}</b><br>${m[2]}</div><div class="mk">${m[3]} kcal<br><span class="mute">${m[4]} g P</span></div></div>`).join('')+`<div class="tot"><span>${k.toLocaleString('en-IN')} kcal</span><span>${p} g protein</span><span class="mute" style="font-weight:500">${curDay===6?'Refeed: extra carbs, fat still low.':'Skip the 9:15 snack if not hungry.'}</span></div>`;
+}
+$('#daySeg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;curDay=+b.dataset.d;renderMeals()});
+$('#swaps').innerHTML=[
+ ['Chai with biscuits or namkeen','Roasted chana, makhana, or 2 khakhra','Protein and crunch instead of maida and palm oil'],
+ ['Samosa, kachori, pakora','Air-fried paneer tikka or besan chilla','Same spices, a third of the calories'],
+ ['Chole bhature','Chole + 1 tandoori roti + onion salad','Keeps the taste, loses the deep-fried bread'],
+ ['Momos (fried) with mayo','6 steamed paneer or veg momos, red chutney','Steamed, no mayo'],
+ ['Golgappe','Once a week, 5–6 pieces; or sprouts chaat','Small portion satisfies the craving'],
+ ['Pav bhaji','Bhaji + 1 pav without butter, or with a roti','Veg-heavy, butter-light'],
+ ['Pizza or burger','Roti pizza with paneer and veg, or egg-white burger in a multigrain bun','High protein, homemade'],
+ ['Mithai, ice cream','Hung-curd shrikhand with elaichi + stevia; frozen banana "kulfi"; 2 squares 70% dark chocolate','Sweet, but low sugar'],
+ ['Something sweet after dinner','2 dates + 5 almonds, or protein kheer (skim milk + whey + makhana)','Small, planned, done'],
+ ['Late-night hunger','Hung curd, 3 boiled whites, cucumber with chaat masala, warm haldi milk, chamomile tea','Protein and volume, nearly no carbs'],
+ ['Cold drink or packaged juice','Fresh lime soda without sugar, chaas, sparkling water','Liquid sugar goes straight to your liver'],
+ ['Soya chaap from the stall','Tandoori chaap, not malai or butter','Cuts the cream and butter']
+].map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td class="mute">${r[2]}</td></tr>`).join('');
+$('#grocery').innerHTML=[
+ ['Protein','4 dozen eggs · 700 g low-fat paneer (or make it from 4 L toned milk) · 300 g soya chunks · 100 g soya granules · 3 kg toned-milk curd (for hung curd) · 2 L skimmed milk · whey (1 kg lasts a month)'],
+ ['Dals & beans','500 g moong dal · 250 g masoor · 250 g rajma · 500 g kabuli chana · 250 g whole moong (sprouts) · 250 g besan · 250 g roasted chana'],
+ ['Grains','2 kg multigrain atta · 500 g jowar/bajra atta · 500 g oats · 500 g brown rice · 250 g foxtail millet · 250 g poha · 1 small multigrain loaf'],
+ ['Vegetables','Spinach, methi, lauki, cauliflower, cabbage, beans, capsicum, mushrooms, carrots, beetroot, peas · 1.5 kg cucumber · 2 kg tomato · 2 kg onion · lettuce · ginger, garlic, chilli, mint, coriander, lemons'],
+ ['Fruit (winter season)','7 small bananas · guava · apples · papaya · kinnow/oranges · amla'],
+ ['Nuts, seeds, fats','100 g almonds · 100 g walnuts · 100 g flax or chia · 100 g peanuts · 200 g makhana · mustard oil · small olive oil · small ghee'],
+ ['Extras','Black coffee · green tea · isabgol · stevia · chaat masala, jeera, haldi, cinnamon · muslin cloth for hung curd']
+].map(([h,t])=>`<div class="card"><h3>${h}</h3><p>${t}</p></div>`).join('');
+$('#waterBars').innerHTML=[['5:30–7:15','1 L (wake + workout)',1],['7:15–10:00','500 ml',.5],['10:00–1:00','1 L (bottle 2)',1],['1:00–4:00','750 ml',.75],['4:00–7:00','500 ml',.5],['After dinner','250 ml, stop by 9 pm',.25]].map(([t,l,v])=>`<div class="bar"><span>${t}</span><div class="t"><i style="width:${v*100}%"></i></div><b style="white-space:nowrap">${l.split(' ')[0]} ${l.split(' ')[1]}</b></div>`).join('');
+
+/* ---------- desk ---------- */
+tl('#deskTL',[
+ ['9:00','<b>Start strong.</b> Big glass of water. Stand, 10 shoulder rolls, set your posture.'],
+ ['9:55','<b>Neck & eyes reset · 2 min.</b> Chin tucks ×10, ear-to-shoulder 20 s/side, look 20 ft away for 20 s.'],
+ ['10:00','<b>Walking pad block 1 · 40–45 min</b> at 3–4 km/h. Emails, reading, calls.'],
+ ['10:55','<b>Hip opener · 3 min.</b> Couch stretch 45 s/side, glute bridges ×15, standing hip circles ×10.'],
+ ['11:55','<b>Posture pump · 3 min.</b> Band pull-aparts ×20, wall angels ×10, doorway chest stretch 30 s/side.'],
+ ['1:00','<b>Lunch, then walk 10 min.</b> Indoors or out. Blood sugar and liver both win.'],
+ ['1:55','<b>Leg wake-up · 3 min.</b> 20 air squats, 20 calf raises, 10 reverse lunges/leg.'],
+ ['2:55','<b>Spine · 3 min.</b> Cat-cow ×10, thoracic open books ×8/side, seated twist 20 s/side.'],
+ ['3:00','<b>Walking pad block 2 · 40–45 min.</b> Calls are walking calls.'],
+ ['3:55','<b>Power 5 · 5 min.</b> 2 rounds: 20 KB swings, 10 push-ups, 30 s plank.'],
+ ['4:55','<b>Stepper · 5 min</b> steady, or stairs up and down.'],
+ ['5:55','<b>Shut-down · 3 min.</b> Hamstring fold, child\'s pose, write tomorrow\'s top 3. Laptop closed.']],[2,5,8,10]);
+
+/* ---------- lifestyle ---------- */
+tl('#sleepTL',[
+ ['8:30','Last screen work. Lights dimmed, warm bulbs only.'],
+ ['9:00','Prep tomorrow: gym clothes out, breakfast set, bottles filled.'],
+ ['9:15','Wind-down: warm shower, 10 min stretching or reading paper pages. Phone charges outside the bedroom.'],
+ ['9:45','Write 3 lines: one win, one thing to improve, one thing you\'re grateful for.'],
+ ['10:00','Lights out. Room cool (fan/AC at 24–26°C), dark, quiet. Earplugs if needed.'],
+ ['5:30','Wake at the same time every day, weekends within 1 hour. No snooze.']]);
+tl('#amTL',[['5:30','Water + sunlight + 2 min of planning'],['5:40','Pre-workout snack, coffee'],['6:00','Train 60–75 min'],['7:15','Cold-finish shower, skincare'],['7:45','Breakfast'],['8:00','15 min walk + review the day\'s 3 priorities'],['8:30','Groom: hair, beard line, dress properly even at home'],['9:00','Work']]);
+tl('#pmTL',[['6:00','Log off. 20–30 min walk outside (pad if AQI > 200)'],['6:45','Optional second session 15 min'],['7:30','Dinner with family, phone away'],['8:15','Tick the tracker, meal prep, kitchen closed'],['8:30','Family, hobby, reading — no work'],['9:15','Wind-down routine'],['10:00','Sleep']]);
+$('#life').innerHTML=[
+ ['Posture','Stand tall like a string pulls your head up: chest open, shoulders down, chin level. Do chin tucks and pull-aparts daily. Good posture alone makes you look 3 kg leaner.'],
+ ['Grooming','Haircut every 3–4 weeks, a style that suits a leaner face. Beard: clean neckline 1 finger above the Adam\'s apple, sharp cheek line. Nails short. Fresh deodorant after every shower.'],
+ ['Style','Fit beats brand. Buy tees that fit your shoulders and taper at the waist. Solid colours: navy, black, white, olive, grey. Chinos, dark jeans, white sneakers. Size down as you shrink — buy one new piece at weeks 4, 8 and 12.'],
+ ['Stress control','Box breathing 2 min before stressful calls. 10 min of morning sunlight. Write worries down at night. Stress raises cortisol, which drives belly fat and cravings.'],
+ ['Discipline','Decide once, not daily: same wake time, same meals, same workout slot. Use the 2-minute rule — just start the warm-up; the rest follows.'],
+ ['Confidence','Keep promises to yourself: every ticked box is proof. Make eye contact, speak a little slower, take up space. Learn one new skill (cooking a high-protein dish counts).']
+].map(([h,t])=>`<div class="card"><h3>${h}</h3><p>${t}</p></div>`).join('');
+
+/* ---------- tracker ---------- */
+const CH=[['w','Workout done','or rest-day walk'],['s','Steps target','see this week\'s number'],['h','Water 3.5 L+','4 bottles'],['p','Protein 140 g+','tick when hit'],['c','Clean diet','no junk, no sugar'],['z','Slept 7 h+','last night']];
+const dateOf=n=>{const d=pd(S.start);d.setDate(d.getDate()+n-1);return d};
+const fmt=d=>d.toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+function renderToday(){
+  const n=viewDay,w=Math.ceil(n/7),di=(n-1)%7,raw=dayNum();
+  const ses=P[PH(w)][di];
+  $('#todayTitle').textContent=`Day ${n} · Week ${w}`;
+  $('#todaySub').textContent=`${fmt(dateOf(n))} · ${ses.t}${raw<1?' · plan starts '+fmt(dateOf(1)):''}${raw>84?' · plan complete!':''} · ${STEPS[w].toLocaleString('en-IN')} steps`;
+  const st=S.days['d'+n]||{};
+  $('#todayChecks').innerHTML=CH.map(([k,l,s])=>`<label class="chk"><input type="checkbox" data-k="${k}" ${st[k]?'checked':''}><span>${l}<small>${s}</small></span></label>`).join('');
+  $('#daypill').textContent=raw<1?`Starts ${fmt(dateOf(1))}`:raw>84?'Plan complete':`Day ${raw} of 84`;
+}
+$('#todayChecks').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;const id='d'+viewDay;S.days[id]={...(S.days[id]||{}),[k]:e.target.checked?1:0};save();renderGrid();renderCI()});
+$('#prevDay').onclick=()=>{viewDay=clampDay(viewDay-1);renderToday();renderGrid()};
+$('#nextDay').onclick=()=>{viewDay=clampDay(viewDay+1);renderToday();renderGrid()};
+$('#goToday').onclick=()=>{viewDay=clampDay(dayNum());renderToday();renderGrid()};
+const score=n=>{const st=S.days['d'+n]||{};return CH.reduce((a,[k])=>a+(st[k]?1:0),0)};
+function renderGrid(){
+  const raw=dayNum();let h='<span></span>'+DN.map(d=>`<span class="wl" style="text-align:center">${d.slice(0,2)}</span>`).join('');
+  for(let w=1;w<=12;w++){h+=`<span class="wl">W${w}</span>`;for(let i=0;i<7;i++){const n=(w-1)*7+i+1,sc=score(n);const f=sc===0?'':sc<3?'f1':sc<6?'f2':'f3';h+=`<button data-n="${n}" class="${f}${n===viewDay?' cur':''}${n>raw?' fut':''}" aria-label="Day ${n}, ${sc} of 6 ticked">${n}</button>`}}
+  $('#grid84').innerHTML=h;
+}
+$('#grid84').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;viewDay=+b.dataset.n;renderToday();renderGrid();$('#todayTitle').scrollIntoView({behavior:'smooth',block:'start'})});
+$('#startDate').value=S.start;
+$('#startDate').addEventListener('change',e=>{if(!e.target.value)return;S.start=e.target.value;save();viewDay=clampDay(dayNum());renderAllTracker();renderTargets();renderPhaseSeg()});
+$('#ciWeek').innerHTML=Array.from({length:13},(_,w)=>`<option value="${w}">${w===0?'Week 0 · start':'Week '+w}</option>`).join('');
+const FIELDS=['wt','waist','chest','arms','en','sk','ph','note'];
+function loadCI(){const w=$('#ciWeek').value,d=S.weeks[w]||{};FIELDS.forEach(f=>{$('#ci_'+f).value=d[f]??''})}
+$('#ciWeek').value=String(Math.min(12,Math.max(0,Math.ceil((dayNum()-1)/7))));
+$('#ciWeek').addEventListener('change',loadCI);
+$('#ciSave').onclick=()=>{const w=$('#ciWeek').value,d={};FIELDS.forEach(f=>{const v=$('#ci_'+f).value.trim();if(v!=='')d[f]=v});S.weeks[w]=d;save();renderCI();drawCharts();renderTargets();renderMiles();toast('Check-in saved')};
+function renderCI(){
+  const rows=[];for(let w=0;w<=12;w++){const d=S.weeks[w];let hab='';if(w>0){let t=0;for(let i=1;i<=7;i++)t+=score((w-1)*7+i);hab=Math.round(t/42*100)+'%'}
+    if(!d&&!hab)continue;if(!d&&hab==='0%')continue;
+    const g=k=>d&&d[k]!=null?esc(d[k]):'';
+    rows.push(`<tr><td><b>${w===0?'Start':'Week '+w}</b></td><td>${g('wt')}${d&&d.wt?` <span class="mute">/ ${T[w]}</span>`:''}</td><td>${g('waist')}</td><td>${g('chest')}</td><td>${g('arms')}</td><td>${g('en')}</td><td>${g('sk')}</td><td>${hab}</td></tr>`)}
+  $('#ciTable tbody').innerHTML=rows.join('')||'<tr><td colspan="8" class="mute">No check-ins yet. Start with Week 0.</td></tr>';
+}
+function renderMiles(){
+  const m=[[4,'New training shoes or a full-body massage','Clothes feel looser, push-ups and swings feel easy again.'],[8,'A 16 kg kettlebell for Phase 3 + a fitted shirt','Visible jawline and shoulders, waist down a belt notch or two.'],[12,'Proper photoshoot, new outfit, and a weekend trip','Lean, athletic, new blood reports in hand.']];
+  $('#miles').innerHTML=m.map(([w,r,f])=>{const d=S.weeks[w]||{},wt=parseFloat(d.wt),hit=isFinite(wt)&&wt<=T[w]+0.3;const wa=waistT(w);return `<div class="card"><div class="big">Week ${w}</div><p><b>Target:</b> ${T[w]} kg${wa!=null?`, waist ${wa} cm`:''}, ${w*7*0.85|0}+ days ticked well.</p><p><b>You'll notice:</b> ${f}</p><p><b>Reward:</b> ${r}</p>${hit?'<span class="done-badge">Target hit — claim it</span>':isFinite(wt)?`<span class="mute small">Logged ${esc(d.wt)} kg. Close counts if the waist is on track.</span>`:''}</div>`}).join('');
+}
+function renderAllTracker(){renderToday();renderGrid();loadCI();renderCI();renderMiles();drawCharts()}
+$('#copyData').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(S));toast('Backup copied')}catch(e){$('#restoreBox').hidden=false;$('#restoreText').value=JSON.stringify(S);toast('Copy the text below')}};
+$('#showRestore').onclick=()=>{$('#restoreBox').hidden=!$('#restoreBox').hidden};
+$('#doRestore').onclick=()=>{try{const d=JSON.parse($('#restoreText').value);if(!d||typeof d!=='object'||!d.days)throw 0;S=d;S.weeks=S.weeks||{};save();$('#startDate').value=S.start;viewDay=clampDay(dayNum());renderAllTracker();renderTargets();toast('Restored')}catch(e){toast('That backup is not valid')}};
+
+/* ---------- routing ---------- */
+const VIEWS=['overview','workout','diet','desk','skin','tracker'];
+function route(){
+  const h=location.hash.slice(1);const v=VIEWS.includes(h)?h:'overview';
+  VIEWS.forEach(n=>$('#v-'+n).classList.toggle('on',n===v));
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(v==='tracker')renderAllTracker();
+  drawCharts();
+}
+window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
+
+/* ---------- boot ---------- */
+renderTargets();renderPhaseSeg();renderMeals();renderToday();route();
+
+/* ---------- home-screen app (offline) ---------- */
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname)){navigator.serviceWorker.register('sw.js').catch(()=>{})}
+
+/* ---------- optional cloud sync (signed-in viewers) ---------- */
+(async()=>{try{
+  if(!window.claude||!window.claude.use)return;
+  const [db,user]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
+  if(!db||!user)return;
+  const id=await user.id();if(!id)return;
+  const ref=db.doc('data/users/'+id+'/state');
+  const snap=await ref.get();
+  if(snap.exists){const d=snap.data();if(d&&(d.ts||0)>(S.ts||0)){S=JSON.parse(JSON.stringify(d));S.days=S.days||{};S.weeks=S.weeks||{};save(false);$('#startDate').value=S.start;viewDay=clampDay(dayNum());renderTargets();renderPhaseSeg();renderAllTracker()}}
+  cloudRef=ref;cloudReady=snap.exists||!(snap.metadata&&snap.metadata.fromCache);
+  if(cloudReady&&(!snap.exists||(snap.data().ts||0)<(S.ts||0))&&S.ts)ref.set(JSON.parse(JSON.stringify(S))).catch(()=>{});
+  $('#saveNote').textContent='Saved in this browser and synced to your Claude account, so it also shows on your phone.';
+}catch(e){}})();
+}
+</script>
+</body>
+</html>
